@@ -182,18 +182,18 @@
 "cmd": "git clone https://github.com/rocketride-org/rocketride-server.git"
 },
 {
-"repo": "nukeop/nuclear",
-"type": "tool",
-"dom": "General",
-"desc": "Streaming music player that finds free music for you",
-"cmd": "git clone https://github.com/nukeop/nuclear.git"
-},
-{
 "repo": "zhouxiaoka/autoclip",
 "type": "agent",
 "dom": "Code",
 "desc": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接",
 "cmd": "git clone https://github.com/zhouxiaoka/autoclip.git"
+},
+{
+"repo": "nukeop/nuclear",
+"type": "tool",
+"dom": "General",
+"desc": "Streaming music player that finds free music for you",
+"cmd": "git clone https://github.com/nukeop/nuclear.git"
 },
 {
 "repo": "apify/apify-mcp-server",
@@ -250,6 +250,13 @@
 "dom": "Data",
 "desc": "The Open Context Layer for Data and AI ,  OpenMetadata is the open platform for building trusted data context ",
 "cmd": "git clone https://github.com/open-metadata/OpenMetadata.git"
+},
+{
+"repo": "spree/spree",
+"type": "tool",
+"dom": "Data",
+"desc": "Open Source Platform for DTC, B2B Commerce, Marketplaces & Omnichannel. REST APIs, TypeScript SDKs, and produc",
+"cmd": "git clone https://github.com/spree/spree.git"
 },
 {
 "repo": "yusufkaraaslan/Skill_Seekers",
@@ -334,13 +341,6 @@
 "dom": "Code",
 "desc": "本项目为xiaozhi-esp32提供后端服务，帮助您快速搭建ESP32设备控制服务器。Backend service for xiaozhi-esp32, helps you quickly build an ESP3",
 "cmd": "git clone https://github.com/xinnan-tech/xiaozhi-esp32-server.git"
-},
-{
-"repo": "mcp-use/mcp-use",
-"type": "tool",
-"dom": "Code",
-"desc": "The fullstack MCP framework to develop MCP Apps for ChatGPT / Claude & MCP Servers for AI Agents.",
-"cmd": "git clone https://github.com/mcp-use/mcp-use.git"
 },
 {
 "repo": "Agents365-ai/drawio-skill",
@@ -455,6 +455,13 @@
 "cmd": "git clone https://github.com/alirezarezvani/claude-skills.git"
 },
 {
+"repo": "elementalsouls/Claude-BugHunter",
+"type": "skill",
+"dom": "Security",
+"desc": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disc",
+"cmd": "git clone https://github.com/elementalsouls/Claude-BugHunter.git"
+},
+{
 "repo": "OthmanAdi/planning-with-files",
 "type": "skill",
 "dom": "Code",
@@ -467,13 +474,6 @@
 "dom": "Code",
 "desc": "baoyu-skills",
 "cmd": "git clone https://github.com/JimLiu/baoyu-skills.git"
-},
-{
-"repo": "elementalsouls/Claude-BugHunter",
-"type": "skill",
-"dom": "Security",
-"desc": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disc",
-"cmd": "git clone https://github.com/elementalsouls/Claude-BugHunter.git"
 },
 {
 "repo": "titanwings/distilly",
@@ -581,18 +581,18 @@
 "cmd": "git clone https://github.com/anbeime/skill.git"
 },
 {
-"repo": "zenstory-ai/oh-story-claudecode",
-"type": "skill",
-"dom": "Code",
-"desc": "网文写作 Agent 技能包：扫榜、拆文、大纲细纲、长短篇连载、伏笔追踪、去AI味与封面生成，适配 Claude Code / Codex 等 ｜ Agent skills for writing web novels",
-"cmd": "git clone https://github.com/zenstory-ai/oh-story-claudecode.git"
-},
-{
 "repo": "kaomei/stickman-video-director",
 "type": "skill",
 "dom": "Automation",
 "desc": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube",
 "cmd": "git clone https://github.com/kaomei/stickman-video-director.git"
+},
+{
+"repo": "zenstory-ai/oh-story-claudecode",
+"type": "skill",
+"dom": "Code",
+"desc": "网文写作 Agent 技能包：扫榜、拆文、大纲细纲、长短篇连载、伏笔追踪、去AI味与封面生成，适配 Claude Code / Codex 等 ｜ Agent skills for writing web novels",
+"cmd": "git clone https://github.com/zenstory-ai/oh-story-claudecode.git"
 },
 {
 "repo": "WenyuChiou/awesome-agentic-ai-zh",
@@ -679,11 +679,11 @@
 "cmd": "git clone https://github.com/Appllama/appllama-skills.git"
 },
 {
-"repo": "backnotprop/pstack",
+"repo": "Jakeschincariol/founder-skill",
 "type": "skill",
 "dom": "Code",
-"desc": "Use pstack with claude, codex, pi - Skills and principles for rigorous AI-assisted engineering",
-"cmd": "git clone https://github.com/backnotprop/pstack.git"
+"desc": "Eleven free Claude skills that test a business before you launch it: a board trained on Hormozi, Thiel and Job",
+"cmd": "git clone https://github.com/Jakeschincariol/founder-skill.git"
 },
 {
 "repo": "morluto/rea",
@@ -868,18 +868,18 @@
 "cmd": "git clone https://github.com/citrolabs/ego-lite.git"
 },
 {
-"repo": "KKKKhazix/khazix-skills",
-"type": "skill",
-"dom": "Code",
-"desc": "数字生命卡兹克开源的 AI Skills 合集 | Agent Skills: leader（帮你定义目标）, neat-freak 洁癖, hv-analysis, khazix-writer & more — Cla",
-"cmd": "git clone https://github.com/KKKKhazix/khazix-skills.git"
-},
-{
 "repo": "lemomo-ai/lemo-opuscar",
 "type": "skill",
 "dom": "Code",
 "desc": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style pr",
 "cmd": "git clone https://github.com/lemomo-ai/lemo-opuscar.git"
+},
+{
+"repo": "KKKKhazix/khazix-skills",
+"type": "skill",
+"dom": "Code",
+"desc": "数字生命卡兹克开源的 AI Skills 合集 | Agent Skills: leader（帮你定义目标）, neat-freak 洁癖, hv-analysis, khazix-writer & more — Cla",
+"cmd": "git clone https://github.com/KKKKhazix/khazix-skills.git"
 },
 {
 "repo": "eclipse-theia/theia",
@@ -1001,6 +1001,13 @@
 "cmd": "git clone https://github.com/agentscope-ai/QwenPaw.git"
 },
 {
+"repo": "ccch1mneyyy/dsh-Go",
+"type": "agent",
+"dom": "Design",
+"desc": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+"cmd": "git clone https://github.com/ccch1mneyyy/dsh-Go.git"
+},
+{
 "repo": "Twigpine/openclaude",
 "type": "agent",
 "dom": "General",
@@ -1013,13 +1020,6 @@
 "dom": "Code",
 "desc": "Open-source 24/7 Cowork app for OpenClaw, Hermes, Claude Code, Codex, OpenCode and 20+ more CLI Agent | Custom",
 "cmd": "git clone https://github.com/iOfficeAI/AionUi.git"
-},
-{
-"repo": "ccch1mneyyy/dsh-Go",
-"type": "agent",
-"dom": "Design",
-"desc": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-"cmd": "git clone https://github.com/ccch1mneyyy/dsh-Go.git"
 },
 {
 "repo": "trycua/cua",
