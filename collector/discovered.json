@@ -24,7 +24,7 @@
 "repo": "koala73/worldmonitor",
 "type": "tool",
 "dom": "General",
-"desc": "Real-time global intelligence dashboard. AI-powered news aggregation, geopolitical monitoring, and infrastruct",
+"desc": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, s",
 "cmd": "git clone https://github.com/koala73/worldmonitor.git"
 },
 {
@@ -175,18 +175,18 @@
 "cmd": "git clone https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep.git"
 },
 {
-"repo": "rocketride-org/rocketride-server",
-"type": "tool",
-"dom": "Docs",
-"desc": "RocketRide is an open source AI meta-harness with the only enterprise-grade runtime built on C++. Build, test ",
-"cmd": "git clone https://github.com/rocketride-org/rocketride-server.git"
-},
-{
 "repo": "zhouxiaoka/autoclip",
 "type": "agent",
 "dom": "Code",
 "desc": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接",
 "cmd": "git clone https://github.com/zhouxiaoka/autoclip.git"
+},
+{
+"repo": "rocketride-org/rocketride-server",
+"type": "tool",
+"dom": "Docs",
+"desc": "RocketRide is an open source AI meta-harness with the only enterprise-grade runtime built on C++. Build, test ",
+"cmd": "git clone https://github.com/rocketride-org/rocketride-server.git"
 },
 {
 "repo": "nukeop/nuclear",
@@ -434,6 +434,13 @@
 "cmd": "git clone https://github.com/VoltAgent/awesome-agent-skills.git"
 },
 {
+"repo": "elementalsouls/Claude-BugHunter",
+"type": "skill",
+"dom": "Security",
+"desc": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disc",
+"cmd": "git clone https://github.com/elementalsouls/Claude-BugHunter.git"
+},
+{
 "repo": "alchaincyf/huashu-design",
 "type": "skill",
 "dom": "Code",
@@ -453,13 +460,6 @@
 "dom": "Code",
 "desc": "410 Claude Code skills & agent skills & plugins (120+ Agents, custom commands, 410+ skills, customizable refer",
 "cmd": "git clone https://github.com/alirezarezvani/claude-skills.git"
-},
-{
-"repo": "elementalsouls/Claude-BugHunter",
-"type": "skill",
-"dom": "Security",
-"desc": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disc",
-"cmd": "git clone https://github.com/elementalsouls/Claude-BugHunter.git"
 },
 {
 "repo": "OthmanAdi/planning-with-files",
@@ -616,18 +616,18 @@
 "cmd": "git clone https://github.com/ScrapeCreators/social-media-research-skills.git"
 },
 {
-"repo": "deanpeters/Product-Manager-Skills",
-"type": "skill",
-"dom": "Code",
-"desc": "Product Management skills framework built on battle-tested methods for Claude Code, Cowork, Codex, and AI agen",
-"cmd": "git clone https://github.com/deanpeters/Product-Manager-Skills.git"
-},
-{
 "repo": "kaankiziltug/logo-design-skill",
 "type": "skill",
 "dom": "Code",
 "desc": "A comprehensive logo-design skill for Claude, Gemini CLI, Codex and other AI agents: principles, process, SVG ",
 "cmd": "git clone https://github.com/kaankiziltug/logo-design-skill.git"
+},
+{
+"repo": "deanpeters/Product-Manager-Skills",
+"type": "skill",
+"dom": "Code",
+"desc": "Product Management skills framework built on battle-tested methods for Claude Code, Cowork, Codex, and AI agen",
+"cmd": "git clone https://github.com/deanpeters/Product-Manager-Skills.git"
 },
 {
 "repo": "alchaincyf/huashu-art-motion",
@@ -698,6 +698,13 @@
 "dom": "Code",
 "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
 "cmd": "git clone https://github.com/DietrichGebert/ponytail.git"
+},
+{
+"repo": "garrytan/gstack",
+"type": "skill",
+"dom": "Code",
+"desc": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own ev",
+"cmd": "git clone https://github.com/garrytan/gstack.git"
 },
 {
 "repo": "Leonxlnx/taste-skill",
@@ -840,18 +847,18 @@
 "cmd": "git clone https://github.com/googleworkspace/cli.git"
 },
 {
-"repo": "phuryn/pm-skills",
-"type": "skill",
-"dom": "Code",
-"desc": "PM Skills Marketplace: 100+ agentic skills, commands, and plugins — from discovery to strategy, execution, lau",
-"cmd": "git clone https://github.com/phuryn/pm-skills.git"
-},
-{
 "repo": "NVIDIA/SkillSpector",
 "type": "skill",
 "dom": "Security",
 "desc": "Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injec",
 "cmd": "git clone https://github.com/NVIDIA/SkillSpector.git"
+},
+{
+"repo": "phuryn/pm-skills",
+"type": "skill",
+"dom": "Code",
+"desc": "PM Skills Marketplace: 100+ agentic skills, commands, and plugins — from discovery to strategy, execution, lau",
+"cmd": "git clone https://github.com/phuryn/pm-skills.git"
 },
 {
 "repo": "agentskills/agentskills",
@@ -887,13 +894,6 @@
 "dom": "Automation",
 "desc": "Eclipse Theia is an open-source platform for building custom IDEs and tools for browser and desktop. It includ",
 "cmd": "git clone https://github.com/eclipse-theia/theia.git"
-},
-{
-"repo": "microsoft/SkillOpt",
-"type": "skill",
-"dom": "General",
-"desc": "SkillOpt is a text-space optimizer that trains reusable natural-language skills for frozen LLM agents through ",
-"cmd": "git clone https://github.com/microsoft/SkillOpt.git"
 },
 {
 "repo": "NousResearch/hermes-agent",
