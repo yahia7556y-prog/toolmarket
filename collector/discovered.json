@@ -133,6 +133,13 @@
 "cmd": "git clone https://github.com/modelcontextprotocol/python-sdk.git"
 },
 {
+"repo": "xerj-org/xerj",
+"type": "tool",
+"dom": "Data",
+"desc": "AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and P",
+"cmd": "git clone https://github.com/xerj-org/xerj.git"
+},
+{
 "repo": "czlonkowski/n8n-mcp",
 "type": "tool",
 "dom": "Communication",
@@ -145,13 +152,6 @@
 "dom": "Communication",
 "desc": "🔥 MaxKB is an open-source platform for building enterprise-grade agents.  强大易用的开源企业级智能体平台。",
 "cmd": "git clone https://github.com/1Panel-dev/MaxKB.git"
-},
-{
-"repo": "xerj-org/xerj",
-"type": "tool",
-"dom": "Data",
-"desc": "AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and P",
-"cmd": "git clone https://github.com/xerj-org/xerj.git"
 },
 {
 "repo": "Evil0ctal/Douyin_TikTok_Download_API",
@@ -168,18 +168,18 @@
 "cmd": "git clone https://github.com/modelscope/FunASR.git"
 },
 {
-"repo": "wanshuiyin/Auto-claude-code-research-in-sleep",
-"type": "tool",
-"dom": "Automation",
-"desc": "ARIS ⚔️ (Auto-Research-In-Sleep) — Lightweight Markdown-only skills for autonomous ML research: cross-model re",
-"cmd": "git clone https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep.git"
-},
-{
 "repo": "zhouxiaoka/autoclip",
 "type": "agent",
 "dom": "Code",
 "desc": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接",
 "cmd": "git clone https://github.com/zhouxiaoka/autoclip.git"
+},
+{
+"repo": "wanshuiyin/Auto-claude-code-research-in-sleep",
+"type": "tool",
+"dom": "Automation",
+"desc": "ARIS ⚔️ (Auto-Research-In-Sleep) — Lightweight Markdown-only skills for autonomous ML research: cross-model re",
+"cmd": "git clone https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep.git"
 },
 {
 "repo": "rocketride-org/rocketride-server",
@@ -294,6 +294,13 @@
 "cmd": "git clone https://github.com/modelcontextprotocol/typescript-sdk.git"
 },
 {
+"repo": "kajisho5/ffmpeg-skill",
+"type": "tool",
+"dom": "Code",
+"desc": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for ",
+"cmd": "git clone https://github.com/kajisho5/ffmpeg-skill.git"
+},
+{
 "repo": "mrexodia/ida-pro-mcp",
 "type": "tool",
 "dom": "General",
@@ -313,13 +320,6 @@
 "dom": "Data",
 "desc": "小红书（XiaoHongShu、RedNote）链接提取/作品采集工具",
 "cmd": "git clone https://github.com/JoeanAmier/XHS-Downloader.git"
-},
-{
-"repo": "kajisho5/ffmpeg-skill",
-"type": "tool",
-"dom": "Code",
-"desc": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for ",
-"cmd": "git clone https://github.com/kajisho5/ffmpeg-skill.git"
 },
 {
 "repo": "0xJacky/nginx-ui",
@@ -560,11 +560,11 @@
 "cmd": "git clone https://github.com/alchaincyf/zhangxuefeng-skill.git"
 },
 {
-"repo": "Ryze-AI-Adgent/open-seo-mcp-skills",
+"repo": "Ryze-AI-Adgent/open-seo-mcp-claude-skills",
 "type": "skill",
 "dom": "Data",
-"desc": "Free SEO MCP server + open-source SEO and GEO skills for Claude: keyword research, rank tracking, audits, back",
-"cmd": "git clone https://github.com/Ryze-AI-Adgent/open-seo-mcp-skills.git"
+"desc": "Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP ",
+"cmd": "git clone https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills.git"
 },
 {
 "repo": "Jakeschincariol/day-trader-skill",
@@ -602,18 +602,18 @@
 "cmd": "git clone https://github.com/WenyuChiou/awesome-agentic-ai-zh.git"
 },
 {
-"repo": "gosom/google-maps-scraper",
-"type": "skill",
-"dom": "Data",
-"desc": "Open-source Google Maps scraper for business listings. Export phone numbers, websites, ratings, and reviews to",
-"cmd": "git clone https://github.com/gosom/google-maps-scraper.git"
-},
-{
 "repo": "ScrapeCreators/social-media-research-skills",
 "type": "skill",
 "dom": "Data",
 "desc": "AI agent skills for social media research. Outlier posts, comment mining, competitor teardowns, ad libraries &",
 "cmd": "git clone https://github.com/ScrapeCreators/social-media-research-skills.git"
+},
+{
+"repo": "gosom/google-maps-scraper",
+"type": "skill",
+"dom": "Data",
+"desc": "Open-source Google Maps scraper for business listings. Export phone numbers, websites, ratings, and reviews to",
+"cmd": "git clone https://github.com/gosom/google-maps-scraper.git"
 },
 {
 "repo": "kaankiziltug/logo-design-skill",
@@ -672,11 +672,11 @@
 "cmd": "git clone https://github.com/sergebulaev/linkedin-skills.git"
 },
 {
-"repo": "Appllama/appllama-skills",
+"repo": "backnotprop/pstack",
 "type": "skill",
 "dom": "Code",
-"desc": "A builder, not just a researcher. Agent skills that turn top-grossing app patterns into native-quality mobile ",
-"cmd": "git clone https://github.com/Appllama/appllama-skills.git"
+"desc": "Use pstack with claude, codex, pi - Skills and principles for rigorous AI-assisted engineering",
+"cmd": "git clone https://github.com/backnotprop/pstack.git"
 },
 {
 "repo": "Jakeschincariol/founder-skill",
@@ -752,14 +752,14 @@
 "repo": "mvanhorn/last30days-skill",
 "type": "skill",
 "dom": "Data",
-"desc": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthes",
+"desc": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTo",
 "cmd": "git clone https://github.com/mvanhorn/last30days-skill.git"
 },
 {
 "repo": "cathrynlavery/diagram-design",
 "type": "skill",
 "dom": "Data",
-"desc": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diag",
+"desc": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diag",
 "cmd": "git clone https://github.com/cathrynlavery/diagram-design.git"
 },
 {
@@ -1071,6 +1071,13 @@
 "cmd": "git clone https://github.com/walkinglabs/learn-harness-engineering.git"
 },
 {
+"repo": "different-ai/openwork",
+"type": "agent",
+"dom": "Code",
+"desc": "The open-source alternative to Claude Cowork (powered by opencode)",
+"cmd": "git clone https://github.com/different-ai/openwork.git"
+},
+{
 "repo": "liyupi/ai-guide",
 "type": "agent",
 "dom": "Code",
@@ -1188,12 +1195,5 @@
 "dom": "General",
 "desc": "A smarter, self-hosted AI assistant — multi-user, multi-agent.",
 "cmd": "git clone https://github.com/TencentCloud/Octop.git"
-},
-{
-"repo": "jo-inc/camofox-browser",
-"type": "agent",
-"dom": "Automation",
-"desc": "Stealth headless browser for AI agents — bypass Cloudflare, bot detection, and anti-scraping. Drop-in Puppetee",
-"cmd": "git clone https://github.com/jo-inc/camofox-browser.git"
 }
 ]
