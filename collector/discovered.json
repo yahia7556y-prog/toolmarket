@@ -154,18 +154,18 @@
 "cmd": "git clone https://github.com/1Panel-dev/MaxKB.git"
 },
 {
-"repo": "Evil0ctal/Douyin_TikTok_Download_API",
-"type": "tool",
-"dom": "Data",
-"desc": "🚀 自托管的抖音、TikTok、B 站数据采集与无水印视频下载 API，支持 AI agent 通过 MCP 调用与离线语音转文字，Docker 一键部署。| Self-hosted TikTok, Douyin & B",
-"cmd": "git clone https://github.com/Evil0ctal/Douyin_TikTok_Download_API.git"
-},
-{
 "repo": "zhouxiaoka/autoclip",
 "type": "agent",
 "dom": "Code",
 "desc": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接",
 "cmd": "git clone https://github.com/zhouxiaoka/autoclip.git"
+},
+{
+"repo": "Evil0ctal/Douyin_TikTok_Download_API",
+"type": "tool",
+"dom": "Data",
+"desc": "🚀 自托管的抖音、TikTok、B 站数据采集与无水印视频下载 API，支持 AI agent 通过 MCP 调用与离线语音转文字，Docker 一键部署。| Self-hosted TikTok, Douyin & B",
+"cmd": "git clone https://github.com/Evil0ctal/Douyin_TikTok_Download_API.git"
 },
 {
 "repo": "modelscope/FunASR",
@@ -273,6 +273,13 @@
 "cmd": "git clone https://github.com/tonhowtf/omniget.git"
 },
 {
+"repo": "kajisho5/ffmpeg-skill",
+"type": "tool",
+"dom": "Code",
+"desc": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for ",
+"cmd": "git clone https://github.com/kajisho5/ffmpeg-skill.git"
+},
+{
 "repo": "OpenByteInc/QuantDinger",
 "type": "tool",
 "dom": "Data",
@@ -285,13 +292,6 @@
 "dom": "Security",
 "desc": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomousl",
 "cmd": "git clone https://github.com/0x4m4/hexstrike-ai.git"
-},
-{
-"repo": "kajisho5/ffmpeg-skill",
-"type": "tool",
-"dom": "Code",
-"desc": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for ",
-"cmd": "git clone https://github.com/kajisho5/ffmpeg-skill.git"
 },
 {
 "repo": "modelcontextprotocol/typescript-sdk",
@@ -343,11 +343,11 @@
 "cmd": "git clone https://github.com/xinnan-tech/xiaozhi-esp32-server.git"
 },
 {
-"repo": "Agents365-ai/drawio-skill",
-"type": "tool",
+"repo": "Ryze-AI-Adgent/open-seo-mcp-claude-skills",
+"type": "skill",
 "dom": "Data",
-"desc": "Agent skill that turns natural language, code, Terraform/K8s, SQL, OpenAPI, AsyncAPI, Protobuf and GraphQL sou",
-"cmd": "git clone https://github.com/Agents365-ai/drawio-skill.git"
+"desc": "Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP ",
+"cmd": "git clone https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills.git"
 },
 {
 "repo": "thedotmack/claude-mem",
@@ -385,18 +385,18 @@
 "cmd": "git clone https://github.com/code-yeongyu/oh-my-openagent.git"
 },
 {
-"repo": "coreyhaines31/marketingskills",
-"type": "skill",
-"dom": "Automation",
-"desc": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
-"cmd": "git clone https://github.com/coreyhaines31/marketingskills.git"
-},
-{
 "repo": "ayghri/i-have-adhd",
 "type": "skill",
 "dom": "Code",
 "desc": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
 "cmd": "git clone https://github.com/ayghri/i-have-adhd.git"
+},
+{
+"repo": "coreyhaines31/marketingskills",
+"type": "skill",
+"dom": "Automation",
+"desc": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+"cmd": "git clone https://github.com/coreyhaines31/marketingskills.git"
 },
 {
 "repo": "K-Dense-AI/scientific-agent-skills",
@@ -535,7 +535,7 @@
 "repo": "Jeffallan/claude-skills",
 "type": "skill",
 "dom": "Code",
-"desc": "71 Specialized Skills for Full-Stack Developers. Transform Claude Code into your expert pair programmer.",
+"desc": "72 Specialized Skills for Full-Stack Developers. Transform Claude Code into your expert pair programmer.",
 "cmd": "git clone https://github.com/Jeffallan/claude-skills.git"
 },
 {
@@ -551,13 +551,6 @@
 "dom": "Code",
 "desc": "Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what",
 "cmd": "git clone https://github.com/Jakeschincariol/replica-skill.git"
-},
-{
-"repo": "Ryze-AI-Adgent/open-seo-mcp-claude-skills",
-"type": "skill",
-"dom": "Data",
-"desc": "Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP ",
-"cmd": "git clone https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills.git"
 },
 {
 "repo": "Jakeschincariol/day-trader-skill",
@@ -623,18 +616,18 @@
 "cmd": "git clone https://github.com/kaankiziltug/logo-design-skill.git"
 },
 {
-"repo": "deanpeters/Product-Manager-Skills",
-"type": "skill",
-"dom": "Code",
-"desc": "Product Management skills framework built on battle-tested methods for Claude Code, Cowork, Codex, and AI agen",
-"cmd": "git clone https://github.com/deanpeters/Product-Manager-Skills.git"
-},
-{
 "repo": "alchaincyf/huashu-art-motion",
 "type": "skill",
 "dom": "Code",
 "desc": "艺术动画skill：35种艺术风格、9种解说语法，用代码让画动起来。",
 "cmd": "git clone https://github.com/alchaincyf/huashu-art-motion.git"
+},
+{
+"repo": "deanpeters/Product-Manager-Skills",
+"type": "skill",
+"dom": "Code",
+"desc": "Product Management skills framework built on battle-tested methods for Claude Code, Cowork, Codex, and AI agen",
+"cmd": "git clone https://github.com/deanpeters/Product-Manager-Skills.git"
 },
 {
 "repo": "alchaincyf/darwin-skill",
@@ -658,18 +651,18 @@
 "cmd": "git clone https://github.com/browser-act/skills.git"
 },
 {
-"repo": "ikaijua/Awesome-AITools",
-"type": "skill",
-"dom": "Code",
-"desc": "This repo collects awesome AI tools. Welcome everyone to recommend more awesome AI tools together!",
-"cmd": "git clone https://github.com/ikaijua/Awesome-AITools.git"
-},
-{
 "repo": "sergebulaev/linkedin-skills",
 "type": "skill",
 "dom": "Automation",
 "desc": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft co",
 "cmd": "git clone https://github.com/sergebulaev/linkedin-skills.git"
+},
+{
+"repo": "ikaijua/Awesome-AITools",
+"type": "skill",
+"dom": "Code",
+"desc": "This repo collects awesome AI tools. Welcome everyone to recommend more awesome AI tools together!",
+"cmd": "git clone https://github.com/ikaijua/Awesome-AITools.git"
 },
 {
 "repo": "backnotprop/pstack",
@@ -689,7 +682,7 @@
 "repo": "morluto/rea",
 "type": "skill",
 "dom": "Security",
-"desc": "Reverse engineer anything with agents, from app behavior down to native binaries.",
+"desc": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Disc",
 "cmd": "git clone https://github.com/morluto/rea.git"
 },
 {
@@ -994,18 +987,18 @@
 "cmd": "git clone https://github.com/CopilotKit/CopilotKit.git"
 },
 {
-"repo": "agentscope-ai/QwenPaw",
-"type": "agent",
-"dom": "Communication",
-"desc": "Your Personal AI Assistant; easy to install, deploy on your own machine or on the cloud; supports multiple cha",
-"cmd": "git clone https://github.com/agentscope-ai/QwenPaw.git"
-},
-{
 "repo": "ccch1mneyyy/dsh-Go",
 "type": "agent",
 "dom": "Design",
 "desc": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
 "cmd": "git clone https://github.com/ccch1mneyyy/dsh-Go.git"
+},
+{
+"repo": "agentscope-ai/QwenPaw",
+"type": "agent",
+"dom": "Communication",
+"desc": "Your Personal AI Assistant; easy to install, deploy on your own machine or on the cloud; supports multiple cha",
+"cmd": "git clone https://github.com/agentscope-ai/QwenPaw.git"
 },
 {
 "repo": "Twigpine/openclaude",
