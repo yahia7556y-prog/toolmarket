@@ -164,7 +164,7 @@
 "repo": "Evil0ctal/Douyin_TikTok_Download_API",
 "type": "tool",
 "dom": "Data",
-"desc": "🚀 自托管的抖音、TikTok、B 站数据采集与无水印视频下载 API，支持 AI agent 通过 MCP 调用与离线语音转文字，Docker 一键部署。| Self-hosted TikTok, Douyin & B",
+"desc": "🚀 自托管的抖音、TikTok 数据采集与无水印视频下载 API，支持 AI agent 通过 MCP 调用与离线语音转文字，Docker 一键部署。| Self-hosted TikTok & Douyin scrap",
 "cmd": "git clone https://github.com/Evil0ctal/Douyin_TikTok_Download_API.git"
 },
 {
@@ -336,18 +336,18 @@
 "cmd": "git clone https://github.com/trailhq/Trail-Code.git"
 },
 {
-"repo": "xinnan-tech/xiaozhi-esp32-server",
-"type": "tool",
-"dom": "Code",
-"desc": "本项目为xiaozhi-esp32提供后端服务，帮助您快速搭建ESP32设备控制服务器。Backend service for xiaozhi-esp32, helps you quickly build an ESP3",
-"cmd": "git clone https://github.com/xinnan-tech/xiaozhi-esp32-server.git"
-},
-{
 "repo": "Ryze-AI-Adgent/open-seo-mcp-claude-skills",
 "type": "skill",
 "dom": "Data",
 "desc": "Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP ",
 "cmd": "git clone https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills.git"
+},
+{
+"repo": "xinnan-tech/xiaozhi-esp32-server",
+"type": "tool",
+"dom": "Code",
+"desc": "本项目为xiaozhi-esp32提供后端服务，帮助您快速搭建ESP32设备控制服务器。Backend service for xiaozhi-esp32, helps you quickly build an ESP3",
+"cmd": "git clone https://github.com/xinnan-tech/xiaozhi-esp32-server.git"
 },
 {
 "repo": "thedotmack/claude-mem",
@@ -668,15 +668,15 @@
 "repo": "backnotprop/pstack",
 "type": "skill",
 "dom": "Code",
-"desc": "Use pstack with claude, codex, pi - Skills and principles for rigorous AI-assisted engineering",
+"desc": "Use pstack with claude, codex, pi, antigravity - Skills and principles for rigorous AI-assisted engineering",
 "cmd": "git clone https://github.com/backnotprop/pstack.git"
 },
 {
-"repo": "Jakeschincariol/founder-skill",
+"repo": "arjun988/blender-skills",
 "type": "skill",
 "dom": "Code",
-"desc": "Eleven free Claude skills that test a business before you launch it: a board trained on Hormozi, Thiel and Job",
-"cmd": "git clone https://github.com/Jakeschincariol/founder-skill.git"
+"desc": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blo",
+"cmd": "git clone https://github.com/arjun988/blender-skills.git"
 },
 {
 "repo": "morluto/rea",
@@ -980,18 +980,18 @@
 "cmd": "git clone https://github.com/HKUDS/Vibe-Trading.git"
 },
 {
-"repo": "CopilotKit/CopilotKit",
-"type": "agent",
-"dom": "Communication",
-"desc": "The Frontend Stack for Agents & Generative UI. React, Angular, Mobile, Slack, and more.  Makers of the AG-UI P",
-"cmd": "git clone https://github.com/CopilotKit/CopilotKit.git"
-},
-{
 "repo": "ccch1mneyyy/dsh-Go",
 "type": "agent",
 "dom": "Design",
 "desc": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
 "cmd": "git clone https://github.com/ccch1mneyyy/dsh-Go.git"
+},
+{
+"repo": "CopilotKit/CopilotKit",
+"type": "agent",
+"dom": "Communication",
+"desc": "The Frontend Stack for Agents & Generative UI. React, Angular, Mobile, Slack, and more.  Makers of the AG-UI P",
+"cmd": "git clone https://github.com/CopilotKit/CopilotKit.git"
 },
 {
 "repo": "agentscope-ai/QwenPaw",
@@ -1001,18 +1001,18 @@
 "cmd": "git clone https://github.com/agentscope-ai/QwenPaw.git"
 },
 {
-"repo": "Twigpine/openclaude",
-"type": "agent",
-"dom": "General",
-"desc": "runs anywhere. uses anything",
-"cmd": "git clone https://github.com/Twigpine/openclaude.git"
-},
-{
 "repo": "iOfficeAI/AionUi",
 "type": "agent",
 "dom": "Code",
 "desc": "Open-source 24/7 Cowork app for OpenClaw, Hermes, Claude Code, Codex, OpenCode and 20+ more CLI Agent | Custom",
 "cmd": "git clone https://github.com/iOfficeAI/AionUi.git"
+},
+{
+"repo": "Twigpine/openclaude",
+"type": "agent",
+"dom": "General",
+"desc": "runs anywhere. uses anything",
+"cmd": "git clone https://github.com/Twigpine/openclaude.git"
 },
 {
 "repo": "trycua/cua",
