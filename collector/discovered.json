@@ -126,18 +126,18 @@
 "cmd": "git clone https://github.com/activepieces/activepieces.git"
 },
 {
-"repo": "modelcontextprotocol/python-sdk",
-"type": "tool",
-"dom": "General",
-"desc": "The official Python SDK for Model Context Protocol servers and clients",
-"cmd": "git clone https://github.com/modelcontextprotocol/python-sdk.git"
-},
-{
 "repo": "xerj-org/xerj",
 "type": "tool",
 "dom": "Data",
 "desc": "AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and P",
 "cmd": "git clone https://github.com/xerj-org/xerj.git"
+},
+{
+"repo": "modelcontextprotocol/python-sdk",
+"type": "tool",
+"dom": "General",
+"desc": "The official Python SDK for Model Context Protocol servers and clients",
+"cmd": "git clone https://github.com/modelcontextprotocol/python-sdk.git"
 },
 {
 "repo": "czlonkowski/n8n-mcp",
@@ -266,18 +266,18 @@
 "cmd": "git clone https://github.com/yusufkaraaslan/Skill_Seekers.git"
 },
 {
-"repo": "tonhowtf/omniget",
-"type": "tool",
-"dom": "Automation",
-"desc": "Local MCP server that lets Claude Code, Codex, Cursor and Gemini CLI use your own computer and your own logged",
-"cmd": "git clone https://github.com/tonhowtf/omniget.git"
-},
-{
 "repo": "kajisho5/ffmpeg-skill",
 "type": "tool",
 "dom": "Code",
 "desc": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for ",
 "cmd": "git clone https://github.com/kajisho5/ffmpeg-skill.git"
+},
+{
+"repo": "tonhowtf/omniget",
+"type": "tool",
+"dom": "Automation",
+"desc": "The original OmniGet. Free downloader for YouTube, music and the courses you bought (Hotmart, Udemy, Kiwify), ",
+"cmd": "git clone https://github.com/tonhowtf/omniget.git"
 },
 {
 "repo": "OpenByteInc/QuantDinger",
@@ -329,18 +329,18 @@
 "cmd": "git clone https://github.com/0xJacky/nginx-ui.git"
 },
 {
-"repo": "trailhq/Trail-Code",
-"type": "tool",
-"dom": "Code",
-"desc": "One shared memory for every coding agent on your team. Claude Code, Cursor and Codex get a map of your code an",
-"cmd": "git clone https://github.com/trailhq/Trail-Code.git"
-},
-{
 "repo": "Ryze-AI-Adgent/open-seo-mcp-claude-skills",
 "type": "skill",
 "dom": "Data",
 "desc": "Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP ",
 "cmd": "git clone https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills.git"
+},
+{
+"repo": "trailhq/Trail-Code",
+"type": "tool",
+"dom": "Code",
+"desc": "One shared memory for every coding agent on your team. Claude Code, Cursor and Codex get a map of your code an",
+"cmd": "git clone https://github.com/trailhq/Trail-Code.git"
 },
 {
 "repo": "xinnan-tech/xiaozhi-esp32-server",
@@ -567,18 +567,18 @@
 "cmd": "git clone https://github.com/alchaincyf/zhangxuefeng-skill.git"
 },
 {
-"repo": "anbeime/skill",
-"type": "skill",
-"dom": "Docs",
-"desc": "收录最全、更新最快的技能Skills商店：精选原创技能包（涵盖文档处理、内容创作、编程开发、机器学习、自动化工作流），全部打包好可直接安装使用！同时自动抓取GitHub上万个Skills项目，按分类、更新时间、Star数",
-"cmd": "git clone https://github.com/anbeime/skill.git"
-},
-{
 "repo": "kaomei/stickman-video-director",
 "type": "skill",
 "dom": "Automation",
 "desc": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube",
 "cmd": "git clone https://github.com/kaomei/stickman-video-director.git"
+},
+{
+"repo": "anbeime/skill",
+"type": "skill",
+"dom": "Docs",
+"desc": "收录最全、更新最快的技能Skills商店：精选原创技能包（涵盖文档处理、内容创作、编程开发、机器学习、自动化工作流），全部打包好可直接安装使用！同时自动抓取GitHub上万个Skills项目，按分类、更新时间、Star数",
+"cmd": "git clone https://github.com/anbeime/skill.git"
 },
 {
 "repo": "zenstory-ai/oh-story-claudecode",
@@ -602,18 +602,18 @@
 "cmd": "git clone https://github.com/ScrapeCreators/social-media-research-skills.git"
 },
 {
-"repo": "gosom/google-maps-scraper",
-"type": "skill",
-"dom": "Data",
-"desc": "Open-source Google Maps scraper for business listings. Export phone numbers, websites, ratings, and reviews to",
-"cmd": "git clone https://github.com/gosom/google-maps-scraper.git"
-},
-{
 "repo": "kaankiziltug/logo-design-skill",
 "type": "skill",
 "dom": "Code",
 "desc": "A comprehensive logo-design skill for Claude, Gemini CLI, Codex and other AI agents: principles, process, SVG ",
 "cmd": "git clone https://github.com/kaankiziltug/logo-design-skill.git"
+},
+{
+"repo": "gosom/google-maps-scraper",
+"type": "skill",
+"dom": "Data",
+"desc": "Open-source Google Maps scraper for business listings. Export phone numbers, websites, ratings, and reviews to",
+"cmd": "git clone https://github.com/gosom/google-maps-scraper.git"
 },
 {
 "repo": "alchaincyf/huashu-art-motion",
@@ -707,18 +707,18 @@
 "cmd": "git clone https://github.com/Leonxlnx/taste-skill.git"
 },
 {
-"repo": "addyosmani/agent-skills",
-"type": "skill",
-"dom": "Code",
-"desc": "Production-grade engineering skills for AI coding agents.",
-"cmd": "git clone https://github.com/addyosmani/agent-skills.git"
-},
-{
 "repo": "pbakaus/impeccable",
 "type": "skill",
 "dom": "Design",
 "desc": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, cat",
 "cmd": "git clone https://github.com/pbakaus/impeccable.git"
+},
+{
+"repo": "addyosmani/agent-skills",
+"type": "skill",
+"dom": "Code",
+"desc": "Production-grade engineering skills for AI coding agents.",
+"cmd": "git clone https://github.com/addyosmani/agent-skills.git"
 },
 {
 "repo": "nexu-io/open-design",
@@ -973,18 +973,18 @@
 "cmd": "git clone https://github.com/can1357/oh-my-pi.git"
 },
 {
-"repo": "HKUDS/Vibe-Trading",
-"type": "agent",
-"dom": "General",
-"desc": "\"Vibe-Trading: Your Personal Trading Agent\"",
-"cmd": "git clone https://github.com/HKUDS/Vibe-Trading.git"
-},
-{
 "repo": "ccch1mneyyy/dsh-Go",
 "type": "agent",
 "dom": "Design",
 "desc": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
 "cmd": "git clone https://github.com/ccch1mneyyy/dsh-Go.git"
+},
+{
+"repo": "HKUDS/Vibe-Trading",
+"type": "agent",
+"dom": "General",
+"desc": "\"Vibe-Trading: Your Personal Trading Agent\"",
+"cmd": "git clone https://github.com/HKUDS/Vibe-Trading.git"
 },
 {
 "repo": "CopilotKit/CopilotKit",
@@ -1001,6 +1001,13 @@
 "cmd": "git clone https://github.com/agentscope-ai/QwenPaw.git"
 },
 {
+"repo": "trycua/cua",
+"type": "agent",
+"dom": "Data",
+"desc": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, ",
+"cmd": "git clone https://github.com/trycua/cua.git"
+},
+{
 "repo": "iOfficeAI/AionUi",
 "type": "agent",
 "dom": "Code",
@@ -1013,13 +1020,6 @@
 "dom": "General",
 "desc": "runs anywhere. uses anything",
 "cmd": "git clone https://github.com/Twigpine/openclaude.git"
-},
-{
-"repo": "trycua/cua",
-"type": "agent",
-"dom": "Data",
-"desc": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, ",
-"cmd": "git clone https://github.com/trycua/cua.git"
 },
 {
 "repo": "feder-cr/Jobs_Applier_AI_Agent",
