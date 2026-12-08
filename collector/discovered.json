@@ -77,18 +77,18 @@
 "cmd": "git clone https://github.com/DayuanJiang/next-ai-draw-io.git"
 },
 {
-"repo": "github/github-mcp-server",
-"type": "tool",
-"dom": "Code",
-"desc": "GitHub's official MCP Server",
-"cmd": "git clone https://github.com/github/github-mcp-server.git"
-},
-{
 "repo": "mksglu/context-mode",
 "type": "tool",
 "dom": "Data",
 "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 s",
 "cmd": "git clone https://github.com/mksglu/context-mode.git"
+},
+{
+"repo": "github/github-mcp-server",
+"type": "tool",
+"dom": "Code",
+"desc": "GitHub's official MCP Server",
+"cmd": "git clone https://github.com/github/github-mcp-server.git"
 },
 {
 "repo": "oraios/serena",
@@ -112,6 +112,13 @@
 "cmd": "git clone https://github.com/yikart/AiToEarn.git"
 },
 {
+"repo": "xerj-org/xerj",
+"type": "tool",
+"dom": "Data",
+"desc": "AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and P",
+"cmd": "git clone https://github.com/xerj-org/xerj.git"
+},
+{
 "repo": "pascalorg/editor",
 "type": "skill",
 "dom": "Automation",
@@ -124,13 +131,6 @@
 "dom": "Automation",
 "desc": "AI Agents & MCPs & AI Workflow Automation • (~400 MCP servers for AI agents) • AI Automation / AI Agent with M",
 "cmd": "git clone https://github.com/activepieces/activepieces.git"
-},
-{
-"repo": "xerj-org/xerj",
-"type": "tool",
-"dom": "Data",
-"desc": "AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and P",
-"cmd": "git clone https://github.com/xerj-org/xerj.git"
 },
 {
 "repo": "modelcontextprotocol/python-sdk",
@@ -280,18 +280,18 @@
 "cmd": "git clone https://github.com/tonhowtf/omniget.git"
 },
 {
-"repo": "OpenByteInc/QuantDinger",
-"type": "tool",
-"dom": "Data",
-"desc": "The most complete open-source, self-hosted Agentic Trading OS—AI research, Python strategies, factor discovery",
-"cmd": "git clone https://github.com/OpenByteInc/QuantDinger.git"
-},
-{
 "repo": "0x4m4/hexstrike-ai",
 "type": "tool",
 "dom": "Security",
 "desc": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomousl",
 "cmd": "git clone https://github.com/0x4m4/hexstrike-ai.git"
+},
+{
+"repo": "OpenByteInc/QuantDinger",
+"type": "tool",
+"dom": "Data",
+"desc": "The most complete open-source, self-hosted Agentic Trading OS—AI research, Python strategies, factor discovery",
+"cmd": "git clone https://github.com/OpenByteInc/QuantDinger.git"
 },
 {
 "repo": "modelcontextprotocol/typescript-sdk",
@@ -308,18 +308,18 @@
 "cmd": "git clone https://github.com/mrexodia/ida-pro-mcp.git"
 },
 {
-"repo": "ccfos/nightingale",
-"type": "tool",
-"dom": "Data",
-"desc": "Open-source, self-hosted alerting for metrics, logs, and databases. Includes a built-in AI agent and MCP serve",
-"cmd": "git clone https://github.com/ccfos/nightingale.git"
-},
-{
 "repo": "JoeanAmier/XHS-Downloader",
 "type": "tool",
 "dom": "Data",
 "desc": "小红书（XiaoHongShu、RedNote）链接提取/作品采集工具",
 "cmd": "git clone https://github.com/JoeanAmier/XHS-Downloader.git"
+},
+{
+"repo": "ccfos/nightingale",
+"type": "tool",
+"dom": "Data",
+"desc": "Open-source, self-hosted alerting for metrics, logs, and databases. Includes a built-in AI agent and MCP serve",
+"cmd": "git clone https://github.com/ccfos/nightingale.git"
 },
 {
 "repo": "0xJacky/nginx-ui",
@@ -644,18 +644,18 @@
 "cmd": "git clone https://github.com/QingYunA/answer-me-with-html.git"
 },
 {
-"repo": "browser-act/skills",
-"type": "skill",
-"dom": "Data",
-"desc": "Browser automation CLI built for AI agents. Break through anti-bot walls, hand off to humans across platforms ",
-"cmd": "git clone https://github.com/browser-act/skills.git"
-},
-{
 "repo": "sergebulaev/linkedin-skills",
 "type": "skill",
 "dom": "Automation",
 "desc": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft co",
 "cmd": "git clone https://github.com/sergebulaev/linkedin-skills.git"
+},
+{
+"repo": "browser-act/skills",
+"type": "skill",
+"dom": "Data",
+"desc": "Browser automation CLI built for AI agents. Break through anti-bot walls, hand off to humans across platforms ",
+"cmd": "git clone https://github.com/browser-act/skills.git"
 },
 {
 "repo": "ikaijua/Awesome-AITools",
@@ -861,18 +861,18 @@
 "cmd": "git clone https://github.com/agentskills/agentskills.git"
 },
 {
-"repo": "citrolabs/ego-lite",
-"type": "agent",
-"dom": "Automation",
-"desc": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state wi",
-"cmd": "git clone https://github.com/citrolabs/ego-lite.git"
-},
-{
 "repo": "lemomo-ai/lemo-opuscar",
 "type": "skill",
 "dom": "Code",
 "desc": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style pr",
 "cmd": "git clone https://github.com/lemomo-ai/lemo-opuscar.git"
+},
+{
+"repo": "citrolabs/ego-lite",
+"type": "agent",
+"dom": "Automation",
+"desc": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state wi",
+"cmd": "git clone https://github.com/citrolabs/ego-lite.git"
 },
 {
 "repo": "KKKKhazix/khazix-skills",
@@ -1032,7 +1032,7 @@
 "repo": "jackwener/OpenCLI",
 "type": "agent",
 "dom": "Automation",
-"desc": "Make Any Website into CLI & Use your logged-in browser by AI agent. ",
+"desc": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ buil",
 "cmd": "git clone https://github.com/jackwener/OpenCLI.git"
 },
 {
@@ -1169,18 +1169,18 @@
 "cmd": "git clone https://github.com/lsdefine/GenericAgent.git"
 },
 {
-"repo": "helloianneo/ian-xiaohei-illustrations",
-"type": "agent",
-"dom": "Code",
-"desc": "中文小黑怪诞正文配图生成 Skill | 16:9 白底手绘 | 少量红橙蓝批注 | Codex Skill",
-"cmd": "git clone https://github.com/helloianneo/ian-xiaohei-illustrations.git"
-},
-{
 "repo": "genspark-ai/genoffice",
 "type": "agent",
 "dom": "Docs",
 "desc": "Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI age",
 "cmd": "git clone https://github.com/genspark-ai/genoffice.git"
+},
+{
+"repo": "helloianneo/ian-xiaohei-illustrations",
+"type": "agent",
+"dom": "Code",
+"desc": "中文小黑怪诞正文配图生成 Skill | 16:9 白底手绘 | 少量红橙蓝批注 | Codex Skill",
+"cmd": "git clone https://github.com/helloianneo/ian-xiaohei-illustrations.git"
 },
 {
 "repo": "TencentCloud/Octop",
