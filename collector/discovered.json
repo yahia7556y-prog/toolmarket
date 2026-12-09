@@ -140,6 +140,13 @@
 "cmd": "git clone https://github.com/modelcontextprotocol/python-sdk.git"
 },
 {
+"repo": "zhouxiaoka/autoclip",
+"type": "agent",
+"dom": "Code",
+"desc": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接",
+"cmd": "git clone https://github.com/zhouxiaoka/autoclip.git"
+},
+{
 "repo": "czlonkowski/n8n-mcp",
 "type": "tool",
 "dom": "Communication",
@@ -152,13 +159,6 @@
 "dom": "Communication",
 "desc": "🔥 MaxKB is an open-source platform for building enterprise-grade agents.  强大易用的开源企业级智能体平台。",
 "cmd": "git clone https://github.com/1Panel-dev/MaxKB.git"
-},
-{
-"repo": "zhouxiaoka/autoclip",
-"type": "agent",
-"dom": "Code",
-"desc": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接",
-"cmd": "git clone https://github.com/zhouxiaoka/autoclip.git"
 },
 {
 "repo": "Evil0ctal/Douyin_TikTok_Download_API",
@@ -182,18 +182,18 @@
 "cmd": "git clone https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep.git"
 },
 {
-"repo": "rocketride-org/rocketride-server",
-"type": "tool",
-"dom": "Docs",
-"desc": "RocketRide is an open source AI meta-harness with the only enterprise-grade runtime built on C++. Build, test ",
-"cmd": "git clone https://github.com/rocketride-org/rocketride-server.git"
-},
-{
 "repo": "apify/apify-mcp-server",
 "type": "tool",
 "dom": "Data",
 "desc": "The Apify MCP server enables your AI agents to extract data from social media, search engines, maps, e-commerc",
 "cmd": "git clone https://github.com/apify/apify-mcp-server.git"
+},
+{
+"repo": "rocketride-org/rocketride-server",
+"type": "tool",
+"dom": "Docs",
+"desc": "RocketRide is an open source AI meta-harness with the only enterprise-grade runtime built on C++. Build, test ",
+"cmd": "git clone https://github.com/rocketride-org/rocketride-server.git"
 },
 {
 "repo": "nukeop/nuclear",
@@ -644,11 +644,25 @@
 "cmd": "git clone https://github.com/QingYunA/answer-me-with-html.git"
 },
 {
+"repo": "backnotprop/pstack",
+"type": "skill",
+"dom": "Code",
+"desc": "Use pstack with claude, codex, pi, antigravity - Skills and principles for rigorous AI-assisted engineering",
+"cmd": "git clone https://github.com/backnotprop/pstack.git"
+},
+{
 "repo": "sergebulaev/linkedin-skills",
 "type": "skill",
 "dom": "Automation",
 "desc": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft co",
 "cmd": "git clone https://github.com/sergebulaev/linkedin-skills.git"
+},
+{
+"repo": "arjun988/blender-skills",
+"type": "skill",
+"dom": "Code",
+"desc": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blo",
+"cmd": "git clone https://github.com/arjun988/blender-skills.git"
 },
 {
 "repo": "browser-act/skills",
@@ -663,20 +677,6 @@
 "dom": "Code",
 "desc": "This repo collects awesome AI tools. Welcome everyone to recommend more awesome AI tools together!",
 "cmd": "git clone https://github.com/ikaijua/Awesome-AITools.git"
-},
-{
-"repo": "backnotprop/pstack",
-"type": "skill",
-"dom": "Code",
-"desc": "Use pstack with claude, codex, pi, antigravity - Skills and principles for rigorous AI-assisted engineering",
-"cmd": "git clone https://github.com/backnotprop/pstack.git"
-},
-{
-"repo": "arjun988/blender-skills",
-"type": "skill",
-"dom": "Code",
-"desc": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blo",
-"cmd": "git clone https://github.com/arjun988/blender-skills.git"
 },
 {
 "repo": "morluto/rea",
@@ -959,6 +959,13 @@
 "cmd": "git clone https://github.com/siyuan-note/siyuan.git"
 },
 {
+"repo": "ccch1mneyyy/dsh-Go",
+"type": "agent",
+"dom": "Design",
+"desc": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+"cmd": "git clone https://github.com/ccch1mneyyy/dsh-Go.git"
+},
+{
 "repo": "codewhale-hq/Codewhale",
 "type": "agent",
 "dom": "Code",
@@ -971,13 +978,6 @@
 "dom": "Code",
 "desc": "⌥ Coding agent with the IDE wired in. Built by Stencil Labs.",
 "cmd": "git clone https://github.com/can1357/oh-my-pi.git"
-},
-{
-"repo": "ccch1mneyyy/dsh-Go",
-"type": "agent",
-"dom": "Design",
-"desc": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-"cmd": "git clone https://github.com/ccch1mneyyy/dsh-Go.git"
 },
 {
 "repo": "HKUDS/Vibe-Trading",
@@ -1022,18 +1022,18 @@
 "cmd": "git clone https://github.com/Twigpine/openclaude.git"
 },
 {
-"repo": "feder-cr/Jobs_Applier_AI_Agent",
-"type": "agent",
-"dom": "Automation",
-"desc": "AIHawk: AI job application bot, automated job search, job hunting, auto-apply to resume-matching jobs while yo",
-"cmd": "git clone https://github.com/feder-cr/Jobs_Applier_AI_Agent.git"
-},
-{
 "repo": "jackwener/OpenCLI",
 "type": "agent",
 "dom": "Automation",
 "desc": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ buil",
 "cmd": "git clone https://github.com/jackwener/OpenCLI.git"
+},
+{
+"repo": "feder-cr/Jobs_Applier_AI_Agent",
+"type": "agent",
+"dom": "Automation",
+"desc": "AIHawk: AI job application bot, automated job search, job hunting, auto-apply to resume-matching jobs while yo",
+"cmd": "git clone https://github.com/feder-cr/Jobs_Applier_AI_Agent.git"
 },
 {
 "repo": "TencentCloud/TencentDB-Agent-Memory",
