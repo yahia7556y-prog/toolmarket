@@ -259,18 +259,18 @@
 "cmd": "git clone https://github.com/spree/spree.git"
 },
 {
-"repo": "yusufkaraaslan/Skill_Seekers",
-"type": "skill",
-"dom": "Data",
-"desc": "Convert documentation websites, GitHub repositories, and PDFs into Claude AI skills with automatic conflict de",
-"cmd": "git clone https://github.com/yusufkaraaslan/Skill_Seekers.git"
-},
-{
 "repo": "kajisho5/ffmpeg-skill",
 "type": "tool",
 "dom": "Code",
 "desc": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for ",
 "cmd": "git clone https://github.com/kajisho5/ffmpeg-skill.git"
+},
+{
+"repo": "yusufkaraaslan/Skill_Seekers",
+"type": "skill",
+"dom": "Data",
+"desc": "Convert documentation websites, GitHub repositories, and PDFs into Claude AI skills with automatic conflict de",
+"cmd": "git clone https://github.com/yusufkaraaslan/Skill_Seekers.git"
 },
 {
 "repo": "tonhowtf/omniget",
@@ -560,18 +560,18 @@
 "cmd": "git clone https://github.com/Jakeschincariol/day-trader-skill.git"
 },
 {
-"repo": "alchaincyf/zhangxuefeng-skill",
-"type": "skill",
-"dom": "Code",
-"desc": "张雪峰.skill — 张雪峰的认知操作系统。高考志愿/考研/职业规划的实战思维框架。由女娲.skill生成。",
-"cmd": "git clone https://github.com/alchaincyf/zhangxuefeng-skill.git"
-},
-{
 "repo": "kaomei/stickman-video-director",
 "type": "skill",
 "dom": "Automation",
 "desc": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube",
 "cmd": "git clone https://github.com/kaomei/stickman-video-director.git"
+},
+{
+"repo": "alchaincyf/zhangxuefeng-skill",
+"type": "skill",
+"dom": "Code",
+"desc": "张雪峰.skill — 张雪峰的认知操作系统。高考志愿/考研/职业规划的实战思维框架。由女娲.skill生成。",
+"cmd": "git clone https://github.com/alchaincyf/zhangxuefeng-skill.git"
 },
 {
 "repo": "anbeime/skill",
@@ -588,18 +588,18 @@
 "cmd": "git clone https://github.com/zenstory-ai/oh-story-claudecode.git"
 },
 {
-"repo": "WenyuChiou/awesome-agentic-ai-zh",
-"type": "skill",
-"dom": "Code",
-"desc": "A trilingual (繁中 / English / 简中) learning roadmap for agentic AI: from LLM basics to multi-agent systems, with",
-"cmd": "git clone https://github.com/WenyuChiou/awesome-agentic-ai-zh.git"
-},
-{
 "repo": "ScrapeCreators/social-media-research-skills",
 "type": "skill",
 "dom": "Data",
 "desc": "AI agent skills for social media research. Outlier posts, comment mining, competitor teardowns, ad libraries &",
 "cmd": "git clone https://github.com/ScrapeCreators/social-media-research-skills.git"
+},
+{
+"repo": "WenyuChiou/awesome-agentic-ai-zh",
+"type": "skill",
+"dom": "Code",
+"desc": "A trilingual (繁中 / English / 简中) learning roadmap for agentic AI: from LLM basics to multi-agent systems, with",
+"cmd": "git clone https://github.com/WenyuChiou/awesome-agentic-ai-zh.git"
 },
 {
 "repo": "kaankiziltug/logo-design-skill",
@@ -651,18 +651,18 @@
 "cmd": "git clone https://github.com/backnotprop/pstack.git"
 },
 {
-"repo": "sergebulaev/linkedin-skills",
-"type": "skill",
-"dom": "Automation",
-"desc": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft co",
-"cmd": "git clone https://github.com/sergebulaev/linkedin-skills.git"
-},
-{
 "repo": "arjun988/blender-skills",
 "type": "skill",
 "dom": "Code",
 "desc": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blo",
 "cmd": "git clone https://github.com/arjun988/blender-skills.git"
+},
+{
+"repo": "sergebulaev/linkedin-skills",
+"type": "skill",
+"dom": "Automation",
+"desc": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft co",
+"cmd": "git clone https://github.com/sergebulaev/linkedin-skills.git"
 },
 {
 "repo": "browser-act/skills",
@@ -829,7 +829,7 @@
 "repo": "topoteretes/cognee",
 "type": "skill",
 "dom": "Data",
-"desc": "Cognee is the open-source AI memory platform for agents. Give your AI agents persistent long-term memory with ",
+"desc": "Cognee is the open-source agent memory SDK. Give your AI agents persistent long-term for free",
 "cmd": "git clone https://github.com/topoteretes/cognee.git"
 },
 {
@@ -878,7 +878,7 @@
 "repo": "KKKKhazix/khazix-skills",
 "type": "skill",
 "dom": "Code",
-"desc": "数字生命卡兹克开源的 AI Skills 合集 | Agent Skills: leader（帮你定义目标）, neat-freak 洁癖, hv-analysis, khazix-writer & more — Cla",
+"desc": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer",
 "cmd": "git clone https://github.com/KKKKhazix/khazix-skills.git"
 },
 {
