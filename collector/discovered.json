@@ -252,18 +252,18 @@
 "cmd": "git clone https://github.com/open-metadata/OpenMetadata.git"
 },
 {
-"repo": "spree/spree",
-"type": "tool",
-"dom": "Data",
-"desc": "Open Source Platform for DTC, B2B Commerce, Marketplaces & Omnichannel. REST APIs, TypeScript SDKs, and produc",
-"cmd": "git clone https://github.com/spree/spree.git"
-},
-{
 "repo": "kajisho5/ffmpeg-skill",
 "type": "tool",
 "dom": "Code",
 "desc": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for ",
 "cmd": "git clone https://github.com/kajisho5/ffmpeg-skill.git"
+},
+{
+"repo": "spree/spree",
+"type": "tool",
+"dom": "Data",
+"desc": "Open Source Platform for DTC, B2B Commerce, Marketplaces & Omnichannel. REST APIs, TypeScript SDKs, and produc",
+"cmd": "git clone https://github.com/spree/spree.git"
 },
 {
 "repo": "yusufkaraaslan/Skill_Seekers",
@@ -672,11 +672,11 @@
 "cmd": "git clone https://github.com/browser-act/skills.git"
 },
 {
-"repo": "ikaijua/Awesome-AITools",
+"repo": "Jakeschincariol/founder-skill",
 "type": "skill",
 "dom": "Code",
-"desc": "This repo collects awesome AI tools. Welcome everyone to recommend more awesome AI tools together!",
-"cmd": "git clone https://github.com/ikaijua/Awesome-AITools.git"
+"desc": "Eleven free Claude skills that test a business before you launch it: a board trained on Hormozi, Thiel and Job",
+"cmd": "git clone https://github.com/Jakeschincariol/founder-skill.git"
 },
 {
 "repo": "morluto/rea",
@@ -854,18 +854,18 @@
 "cmd": "git clone https://github.com/phuryn/pm-skills.git"
 },
 {
-"repo": "agentskills/agentskills",
-"type": "skill",
-"dom": "Docs",
-"desc": "Specification and documentation for Agent Skills",
-"cmd": "git clone https://github.com/agentskills/agentskills.git"
-},
-{
 "repo": "lemomo-ai/lemo-opuscar",
 "type": "skill",
 "dom": "Code",
 "desc": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style pr",
 "cmd": "git clone https://github.com/lemomo-ai/lemo-opuscar.git"
+},
+{
+"repo": "agentskills/agentskills",
+"type": "skill",
+"dom": "Docs",
+"desc": "Specification and documentation for Agent Skills",
+"cmd": "git clone https://github.com/agentskills/agentskills.git"
 },
 {
 "repo": "citrolabs/ego-lite",
