@@ -560,11 +560,11 @@
 "cmd": "git clone https://github.com/Jakeschincariol/day-trader-skill.git"
 },
 {
-"repo": "kaomei/stickman-video-director",
+"repo": "doorlessai/stickman-video-director",
 "type": "skill",
 "dom": "Automation",
 "desc": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube",
-"cmd": "git clone https://github.com/kaomei/stickman-video-director.git"
+"cmd": "git clone https://github.com/doorlessai/stickman-video-director.git"
 },
 {
 "repo": "alchaincyf/zhangxuefeng-skill",
@@ -595,18 +595,18 @@
 "cmd": "git clone https://github.com/zenstory-ai/oh-story-claudecode.git"
 },
 {
-"repo": "WenyuChiou/awesome-agentic-ai-zh",
-"type": "skill",
-"dom": "Code",
-"desc": "A trilingual (繁中 / English / 简中) learning roadmap for agentic AI: from LLM basics to multi-agent systems, with",
-"cmd": "git clone https://github.com/WenyuChiou/awesome-agentic-ai-zh.git"
-},
-{
 "repo": "kaankiziltug/logo-design-skill",
 "type": "skill",
 "dom": "Code",
 "desc": "A comprehensive logo-design skill for Claude, Gemini CLI, Codex and other AI agents: principles, process, SVG ",
 "cmd": "git clone https://github.com/kaankiziltug/logo-design-skill.git"
+},
+{
+"repo": "WenyuChiou/awesome-agentic-ai-zh",
+"type": "skill",
+"dom": "Code",
+"desc": "A trilingual (繁中 / English / 简中) learning roadmap for agentic AI: from LLM basics to multi-agent systems, with",
+"cmd": "git clone https://github.com/WenyuChiou/awesome-agentic-ai-zh.git"
 },
 {
 "repo": "gosom/google-maps-scraper",
@@ -637,18 +637,18 @@
 "cmd": "git clone https://github.com/arjun988/blender-skills.git"
 },
 {
-"repo": "alchaincyf/darwin-skill",
-"type": "skill",
-"dom": "Code",
-"desc": "达尔文.skill —— 一个让你的Skill无限进化的系统：评估→改进→测试→保留或回滚 | Autoresearch-inspired autonomous skill optimization for Claude",
-"cmd": "git clone https://github.com/alchaincyf/darwin-skill.git"
-},
-{
 "repo": "backnotprop/pstack",
 "type": "skill",
 "dom": "Code",
 "desc": "Use pstack with claude, codex, pi, antigravity - Skills and principles for rigorous AI-assisted engineering",
 "cmd": "git clone https://github.com/backnotprop/pstack.git"
+},
+{
+"repo": "alchaincyf/darwin-skill",
+"type": "skill",
+"dom": "Code",
+"desc": "达尔文.skill —— 一个让你的Skill无限进化的系统：评估→改进→测试→保留或回滚 | Autoresearch-inspired autonomous skill optimization for Claude",
+"cmd": "git clone https://github.com/alchaincyf/darwin-skill.git"
 },
 {
 "repo": "QingYunA/answer-me-with-html",
@@ -658,18 +658,18 @@
 "cmd": "git clone https://github.com/QingYunA/answer-me-with-html.git"
 },
 {
-"repo": "sergebulaev/linkedin-skills",
-"type": "skill",
-"dom": "Automation",
-"desc": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft co",
-"cmd": "git clone https://github.com/sergebulaev/linkedin-skills.git"
-},
-{
 "repo": "Jakeschincariol/founder-skill",
 "type": "skill",
 "dom": "Code",
 "desc": "Eleven free Claude skills that test a business before you launch it: a board trained on Hormozi, Thiel and Job",
 "cmd": "git clone https://github.com/Jakeschincariol/founder-skill.git"
+},
+{
+"repo": "sergebulaev/linkedin-skills",
+"type": "skill",
+"dom": "Automation",
+"desc": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft co",
+"cmd": "git clone https://github.com/sergebulaev/linkedin-skills.git"
 },
 {
 "repo": "browser-act/skills",
@@ -840,18 +840,18 @@
 "cmd": "git clone https://github.com/googleworkspace/cli.git"
 },
 {
-"repo": "NVIDIA/SkillSpector",
-"type": "skill",
-"dom": "Security",
-"desc": "Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injec",
-"cmd": "git clone https://github.com/NVIDIA/SkillSpector.git"
-},
-{
 "repo": "lemomo-ai/lemo-opuscar",
 "type": "skill",
 "dom": "Code",
 "desc": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style pr",
 "cmd": "git clone https://github.com/lemomo-ai/lemo-opuscar.git"
+},
+{
+"repo": "NVIDIA/SkillSpector",
+"type": "skill",
+"dom": "Security",
+"desc": "Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injec",
+"cmd": "git clone https://github.com/NVIDIA/SkillSpector.git"
 },
 {
 "repo": "phuryn/pm-skills",
@@ -1099,18 +1099,18 @@
 "cmd": "git clone https://github.com/browser-use/browser-harness.git"
 },
 {
-"repo": "emcie-co/parlant",
-"type": "agent",
-"dom": "Design",
-"desc": "Parlant lets you build and operate reliable CX and support agents from your own AI coding agents.",
-"cmd": "git clone https://github.com/emcie-co/parlant.git"
-},
-{
 "repo": "opensandbox-group/OpenSandbox",
 "type": "agent",
 "dom": "General",
 "desc": "Secure, Fast, and Extensible Sandbox runtime for AI agents.",
 "cmd": "git clone https://github.com/opensandbox-group/OpenSandbox.git"
+},
+{
+"repo": "emcie-co/parlant",
+"type": "agent",
+"dom": "Design",
+"desc": "Parlant lets you build and operate reliable CX and support agents from your own AI coding agents.",
+"cmd": "git clone https://github.com/emcie-co/parlant.git"
 },
 {
 "repo": "leon-ai/leon",
@@ -1162,6 +1162,13 @@
 "cmd": "git clone https://github.com/genspark-ai/genoffice.git"
 },
 {
+"repo": "CodebuffAI/freebuff",
+"type": "agent",
+"dom": "Automation",
+"desc": "Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deployment — plus Buff",
+"cmd": "git clone https://github.com/CodebuffAI/freebuff.git"
+},
+{
 "repo": "fathah/hermes-desktop",
 "type": "agent",
 "dom": "Communication",
@@ -1181,12 +1188,5 @@
 "dom": "Code",
 "desc": "中文小黑怪诞正文配图生成 Skill | 16:9 白底手绘 | 少量红橙蓝批注 | Codex Skill",
 "cmd": "git clone https://github.com/helloianneo/ian-xiaohei-illustrations.git"
-},
-{
-"repo": "TencentCloud/Octop",
-"type": "agent",
-"dom": "General",
-"desc": "A smarter, self-hosted AI assistant — multi-user, multi-agent.",
-"cmd": "git clone https://github.com/TencentCloud/Octop.git"
 }
 ]
