@@ -175,18 +175,18 @@
 "cmd": "git clone https://github.com/modelscope/FunASR.git"
 },
 {
-"repo": "wanshuiyin/Auto-claude-code-research-in-sleep",
-"type": "tool",
-"dom": "Automation",
-"desc": "ARIS ⚔️ (Auto-Research-In-Sleep) — Lightweight Markdown-only skills for autonomous ML research: cross-model re",
-"cmd": "git clone https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep.git"
-},
-{
 "repo": "apify/apify-mcp-server",
 "type": "tool",
 "dom": "Data",
 "desc": "The Apify MCP server enables your AI agents to extract data from social media, search engines, maps, e-commerc",
 "cmd": "git clone https://github.com/apify/apify-mcp-server.git"
+},
+{
+"repo": "wanshuiyin/Auto-claude-code-research-in-sleep",
+"type": "tool",
+"dom": "Automation",
+"desc": "ARIS ⚔️ (Auto-Research-In-Sleep) — Lightweight Markdown-only skills for autonomous ML research: cross-model re",
+"cmd": "git clone https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep.git"
 },
 {
 "repo": "rocketride-org/rocketride-server",
@@ -224,18 +224,18 @@
 "cmd": "git clone https://github.com/MODSetter/SurfSense.git"
 },
 {
-"repo": "triggerdotdev/trigger.dev",
-"type": "tool",
-"dom": "Automation",
-"desc": "Trigger.dev – build and deploy durable AI agents and workflows",
-"cmd": "git clone https://github.com/triggerdotdev/trigger.dev.git"
-},
-{
 "repo": "kajisho5/ffmpeg-skill",
 "type": "tool",
 "dom": "Code",
 "desc": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for ",
 "cmd": "git clone https://github.com/kajisho5/ffmpeg-skill.git"
+},
+{
+"repo": "triggerdotdev/trigger.dev",
+"type": "tool",
+"dom": "Automation",
+"desc": "Trigger.dev – build and deploy durable AI agents and workflows",
+"cmd": "git clone https://github.com/triggerdotdev/trigger.dev.git"
 },
 {
 "repo": "liketrek/TREK",
@@ -322,6 +322,13 @@
 "cmd": "git clone https://github.com/ccfos/nightingale.git"
 },
 {
+"repo": "Ryze-AI-Adgent/open-seo-mcp-claude-skills",
+"type": "skill",
+"dom": "Data",
+"desc": "Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP ",
+"cmd": "git clone https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills.git"
+},
+{
 "repo": "0xJacky/nginx-ui",
 "type": "tool",
 "dom": "Code",
@@ -334,13 +341,6 @@
 "dom": "Code",
 "desc": "One shared memory for every coding agent on your team. Claude Code, Cursor and Codex get a map of your code an",
 "cmd": "git clone https://github.com/trailhq/Trail-Code.git"
-},
-{
-"repo": "Ryze-AI-Adgent/open-seo-mcp-claude-skills",
-"type": "skill",
-"dom": "Data",
-"desc": "Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP ",
-"cmd": "git clone https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills.git"
 },
 {
 "repo": "xinnan-tech/xiaozhi-esp32-server",
@@ -371,11 +371,11 @@
 "cmd": "git clone https://github.com/tt-a1i/archify.git"
 },
 {
-"repo": "Egonex-AI/Understand-Anything",
+"repo": "KnowifyLab/Understand-Anything",
 "type": "skill",
 "dom": "Code",
 "desc": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, se",
-"cmd": "git clone https://github.com/Egonex-AI/Understand-Anything.git"
+"cmd": "git clone https://github.com/KnowifyLab/Understand-Anything.git"
 },
 {
 "repo": "code-yeongyu/oh-my-openagent",
@@ -430,7 +430,7 @@
 "repo": "elementalsouls/Claude-BugHunter",
 "type": "skill",
 "dom": "Security",
-"desc": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disc",
+"desc": "A Claude Code skill bundle for bug hunting and external red-team work - 87 skills, 17 slash commands, 681 disc",
 "cmd": "git clone https://github.com/elementalsouls/Claude-BugHunter.git"
 },
 {
@@ -448,18 +448,18 @@
 "cmd": "git clone https://github.com/alchaincyf/huashu-design.git"
 },
 {
-"repo": "nanocoai/nanoclaw",
-"type": "skill",
-"dom": "Code",
-"desc": "Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container o",
-"cmd": "git clone https://github.com/nanocoai/nanoclaw.git"
-},
-{
 "repo": "alirezarezvani/claude-skills",
 "type": "skill",
 "dom": "Code",
 "desc": "410 Claude Code skills & agent skills & plugins (120+ Agents, custom commands, 410+ skills, customizable refer",
 "cmd": "git clone https://github.com/alirezarezvani/claude-skills.git"
+},
+{
+"repo": "nanocoai/nanoclaw",
+"type": "skill",
+"dom": "Code",
+"desc": "Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container o",
+"cmd": "git clone https://github.com/nanocoai/nanoclaw.git"
 },
 {
 "repo": "OthmanAdi/planning-with-files",
@@ -476,13 +476,6 @@
 "cmd": "git clone https://github.com/JimLiu/baoyu-skills.git"
 },
 {
-"repo": "titanwings/distilly",
-"type": "agent",
-"dom": "Code",
-"desc": "Distilly — Distill how they think into reusable Skills for any Agent or Bot. Formerly Colleague Skill（原同事 Skil",
-"cmd": "git clone https://github.com/titanwings/distilly.git"
-},
-{
 "repo": "google/elephant-goldfish-model",
 "type": "skill",
 "dom": "Code",
@@ -495,6 +488,13 @@
 "dom": "Code",
 "desc": "AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe car",
 "cmd": "git clone https://github.com/Vincentwei1021/video-shotcraft.git"
+},
+{
+"repo": "titanwings/distilly",
+"type": "agent",
+"dom": "Code",
+"desc": "Distilly — Distill how they think into reusable Skills for any Agent or Bot. Formerly Colleague Skill（原同事 Skil",
+"cmd": "git clone https://github.com/titanwings/distilly.git"
 },
 {
 "repo": "latent-spaces/brag",
@@ -546,18 +546,18 @@
 "cmd": "git clone https://github.com/Jakeschincariol/replica-skill.git"
 },
 {
-"repo": "SnailSploit/Claude-Red",
-"type": "skill",
-"dom": "Security",
-"desc": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill",
-"cmd": "git clone https://github.com/SnailSploit/Claude-Red.git"
-},
-{
 "repo": "Jakeschincariol/day-trader-skill",
 "type": "skill",
 "dom": "General",
 "desc": "11 Claude skills for day trading: scan thousands of charts, track breaking news, time every entry and exit, an",
 "cmd": "git clone https://github.com/Jakeschincariol/day-trader-skill.git"
+},
+{
+"repo": "SnailSploit/Claude-Red",
+"type": "skill",
+"dom": "Security",
+"desc": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill",
+"cmd": "git clone https://github.com/SnailSploit/Claude-Red.git"
 },
 {
 "repo": "doorlessai/stickman-video-director",
