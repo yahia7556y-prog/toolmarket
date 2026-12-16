@@ -476,18 +476,18 @@
 "cmd": "git clone https://github.com/JimLiu/baoyu-skills.git"
 },
 {
-"repo": "google/elephant-goldfish-model",
-"type": "skill",
-"dom": "Code",
-"desc": "Open-source plugin for designing and reviewing software with agents",
-"cmd": "git clone https://github.com/google/elephant-goldfish-model.git"
-},
-{
 "repo": "Vincentwei1021/video-shotcraft",
 "type": "skill",
 "dom": "Code",
 "desc": "AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe car",
 "cmd": "git clone https://github.com/Vincentwei1021/video-shotcraft.git"
+},
+{
+"repo": "google/elephant-goldfish-model",
+"type": "skill",
+"dom": "Code",
+"desc": "Open-source plugin for designing and reviewing software with agents",
+"cmd": "git clone https://github.com/google/elephant-goldfish-model.git"
 },
 {
 "repo": "titanwings/distilly",
@@ -672,11 +672,11 @@
 "cmd": "git clone https://github.com/sergebulaev/linkedin-skills.git"
 },
 {
-"repo": "browser-act/skills",
+"repo": "EL4CTEO/blender-skills",
 "type": "skill",
-"dom": "Data",
-"desc": "Browser automation CLI built for AI agents. Break through anti-bot walls, hand off to humans across platforms ",
-"cmd": "git clone https://github.com/browser-act/skills.git"
+"dom": "Code",
+"desc": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: mod",
+"cmd": "git clone https://github.com/EL4CTEO/blender-skills.git"
 },
 {
 "repo": "morluto/rea",
@@ -738,7 +738,7 @@
 "repo": "career-ops-hq/career-ops",
 "type": "agent",
 "dom": "Code",
-"desc": "Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you",
+"desc": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings fro",
 "cmd": "git clone https://github.com/career-ops-hq/career-ops.git"
 },
 {
@@ -801,7 +801,7 @@
 "repo": "sickn33/agentic-awesome-skills",
 "type": "skill",
 "dom": "Code",
-"desc": "3,000+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog dis",
+"desc": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog dis",
 "cmd": "git clone https://github.com/sickn33/agentic-awesome-skills.git"
 },
 {
@@ -861,18 +861,18 @@
 "cmd": "git clone https://github.com/phuryn/pm-skills.git"
 },
 {
-"repo": "agentskills/agentskills",
-"type": "skill",
-"dom": "Docs",
-"desc": "Specification and documentation for Agent Skills",
-"cmd": "git clone https://github.com/agentskills/agentskills.git"
-},
-{
 "repo": "citrolabs/ego-lite",
 "type": "agent",
 "dom": "Automation",
 "desc": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state wi",
 "cmd": "git clone https://github.com/citrolabs/ego-lite.git"
+},
+{
+"repo": "agentskills/agentskills",
+"type": "skill",
+"dom": "Docs",
+"desc": "Specification and documentation for Agent Skills",
+"cmd": "git clone https://github.com/agentskills/agentskills.git"
 },
 {
 "repo": "KKKKhazix/khazix-skills",
@@ -1183,10 +1183,10 @@
 "cmd": "git clone https://github.com/lsdefine/GenericAgent.git"
 },
 {
-"repo": "helloianneo/ian-xiaohei-illustrations",
+"repo": "walidboulanouar/freefall",
 "type": "agent",
-"dom": "Code",
-"desc": "中文小黑怪诞正文配图生成 Skill | 16:9 白底手绘 | 少量红橙蓝批注 | Codex Skill",
-"cmd": "git clone https://github.com/helloianneo/ian-xiaohei-illustrations.git"
+"dom": "Design",
+"desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works w",
+"cmd": "git clone https://github.com/walidboulanouar/freefall.git"
 }
 ]
