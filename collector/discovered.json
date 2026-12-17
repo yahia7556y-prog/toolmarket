@@ -553,18 +553,18 @@
 "cmd": "git clone https://github.com/Jakeschincariol/day-trader-skill.git"
 },
 {
-"repo": "SnailSploit/Claude-Red",
-"type": "skill",
-"dom": "Security",
-"desc": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill",
-"cmd": "git clone https://github.com/SnailSploit/Claude-Red.git"
-},
-{
 "repo": "doorlessai/stickman-video-director",
 "type": "skill",
 "dom": "Automation",
 "desc": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube",
 "cmd": "git clone https://github.com/doorlessai/stickman-video-director.git"
+},
+{
+"repo": "SnailSploit/Claude-Red",
+"type": "skill",
+"dom": "Security",
+"desc": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill",
+"cmd": "git clone https://github.com/SnailSploit/Claude-Red.git"
 },
 {
 "repo": "alchaincyf/zhangxuefeng-skill",
@@ -609,18 +609,18 @@
 "cmd": "git clone https://github.com/WenyuChiou/awesome-agentic-ai-zh.git"
 },
 {
-"repo": "gosom/google-maps-scraper",
-"type": "skill",
-"dom": "Data",
-"desc": "Open-source Google Maps scraper for business listings. Export phone numbers, websites, ratings, and reviews to",
-"cmd": "git clone https://github.com/gosom/google-maps-scraper.git"
-},
-{
 "repo": "alchaincyf/huashu-art-motion",
 "type": "skill",
 "dom": "Code",
 "desc": "艺术动画skill：35种艺术风格、9种解说语法，用代码让画动起来。",
 "cmd": "git clone https://github.com/alchaincyf/huashu-art-motion.git"
+},
+{
+"repo": "gosom/google-maps-scraper",
+"type": "skill",
+"dom": "Data",
+"desc": "Open-source Google Maps scraper for business listings. Export phone numbers, websites, ratings, and reviews to",
+"cmd": "git clone https://github.com/gosom/google-maps-scraper.git"
 },
 {
 "repo": "deanpeters/Product-Manager-Skills",
@@ -966,18 +966,18 @@
 "cmd": "git clone https://github.com/siyuan-note/siyuan.git"
 },
 {
-"repo": "codewhale-hq/Codewhale",
-"type": "agent",
-"dom": "Code",
-"desc": "Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-agent fleets, MCP & plugins, OS",
-"cmd": "git clone https://github.com/codewhale-hq/Codewhale.git"
-},
-{
 "repo": "can1357/oh-my-pi",
 "type": "agent",
 "dom": "Code",
 "desc": "⌥ Coding agent with the IDE wired in. Built by Stencil Labs.",
 "cmd": "git clone https://github.com/can1357/oh-my-pi.git"
+},
+{
+"repo": "codewhale-hq/Codewhale",
+"type": "agent",
+"dom": "Code",
+"desc": "Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-agent fleets, MCP & plugins, OS",
+"cmd": "git clone https://github.com/codewhale-hq/Codewhale.git"
 },
 {
 "repo": "HKUDS/Vibe-Trading",
@@ -1092,6 +1092,13 @@
 "cmd": "git clone https://github.com/teableio/teable.git"
 },
 {
+"repo": "walidboulanouar/freefall",
+"type": "agent",
+"dom": "Design",
+"desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works w",
+"cmd": "git clone https://github.com/walidboulanouar/freefall.git"
+},
+{
 "repo": "browser-use/browser-harness",
 "type": "agent",
 "dom": "Automation",
@@ -1148,18 +1155,18 @@
 "cmd": "git clone https://github.com/e2b-dev/E2B.git"
 },
 {
-"repo": "waooAI/waoowaoo",
-"type": "agent",
-"dom": "Automation",
-"desc": "首家工业级全流程 AI 影视生产平台。Industry-first professional AI Agent platform for controllable film & video production. Fro",
-"cmd": "git clone https://github.com/waooAI/waoowaoo.git"
-},
-{
 "repo": "genspark-ai/genoffice",
 "type": "agent",
 "dom": "Docs",
 "desc": "Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI age",
 "cmd": "git clone https://github.com/genspark-ai/genoffice.git"
+},
+{
+"repo": "waooAI/waoowaoo",
+"type": "agent",
+"dom": "Automation",
+"desc": "首家工业级全流程 AI 影视生产平台。Industry-first professional AI Agent platform for controllable film & video production. Fro",
+"cmd": "git clone https://github.com/waooAI/waoowaoo.git"
 },
 {
 "repo": "CodebuffAI/freebuff",
@@ -1181,12 +1188,5 @@
 "dom": "Automation",
 "desc": "Self-evolving agent: grows skill tree from 3.3K-line seed, achieving full system control with 6x less token co",
 "cmd": "git clone https://github.com/lsdefine/GenericAgent.git"
-},
-{
-"repo": "walidboulanouar/freefall",
-"type": "agent",
-"dom": "Design",
-"desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works w",
-"cmd": "git clone https://github.com/walidboulanouar/freefall.git"
 }
 ]
