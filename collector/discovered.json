@@ -168,18 +168,18 @@
 "cmd": "git clone https://github.com/Evil0ctal/Douyin_TikTok_Download_API.git"
 },
 {
-"repo": "modelscope/FunASR",
-"type": "tool",
-"dom": "General",
-"desc": "Open-source speech recognition toolkit for training, inference, streaming ASR, VAD, punctuation, speaker diari",
-"cmd": "git clone https://github.com/modelscope/FunASR.git"
-},
-{
 "repo": "apify/apify-mcp-server",
 "type": "tool",
 "dom": "Data",
 "desc": "The Apify MCP server enables your AI agents to extract data from social media, search engines, maps, e-commerc",
 "cmd": "git clone https://github.com/apify/apify-mcp-server.git"
+},
+{
+"repo": "modelscope/FunASR",
+"type": "tool",
+"dom": "General",
+"desc": "Open-source speech recognition toolkit for training, inference, streaming ASR, VAD, punctuation, speaker diari",
+"cmd": "git clone https://github.com/modelscope/FunASR.git"
 },
 {
 "repo": "wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -217,18 +217,18 @@
 "cmd": "git clone https://github.com/xpzouying/xiaohongshu-mcp.git"
 },
 {
-"repo": "MODSetter/SurfSense",
-"type": "tool",
-"dom": "Docs",
-"desc": "Air-gapped, private AI for confidential documents. Open-source NotebookLM alternative that runs on your comput",
-"cmd": "git clone https://github.com/MODSetter/SurfSense.git"
-},
-{
 "repo": "kajisho5/ffmpeg-skill",
 "type": "tool",
 "dom": "Code",
 "desc": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for ",
 "cmd": "git clone https://github.com/kajisho5/ffmpeg-skill.git"
+},
+{
+"repo": "MODSetter/SurfSense",
+"type": "tool",
+"dom": "Docs",
+"desc": "Air-gapped, private AI for confidential documents. Open-source NotebookLM alternative that runs on your comput",
+"cmd": "git clone https://github.com/MODSetter/SurfSense.git"
 },
 {
 "repo": "triggerdotdev/trigger.dev",
@@ -385,18 +385,18 @@
 "cmd": "git clone https://github.com/code-yeongyu/oh-my-openagent.git"
 },
 {
-"repo": "ayghri/i-have-adhd",
-"type": "skill",
-"dom": "Code",
-"desc": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
-"cmd": "git clone https://github.com/ayghri/i-have-adhd.git"
-},
-{
 "repo": "coreyhaines31/marketingskills",
 "type": "skill",
 "dom": "Automation",
 "desc": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
 "cmd": "git clone https://github.com/coreyhaines31/marketingskills.git"
+},
+{
+"repo": "ayghri/i-have-adhd",
+"type": "skill",
+"dom": "Code",
+"desc": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
+"cmd": "git clone https://github.com/ayghri/i-have-adhd.git"
 },
 {
 "repo": "K-Dense-AI/scientific-agent-skills",
@@ -535,7 +535,7 @@
 "repo": "Jeffallan/claude-skills",
 "type": "skill",
 "dom": "Code",
-"desc": "72 Specialized Skills for Full-Stack Developers. Transform Claude Code into your expert pair programmer.",
+"desc": "71 Specialized Skills for Full-Stack Developers. Transform Claude Code into your expert pair programmer.",
 "cmd": "git clone https://github.com/Jeffallan/claude-skills.git"
 },
 {
@@ -588,18 +588,18 @@
 "cmd": "git clone https://github.com/ScrapeCreators/social-media-research-skills.git"
 },
 {
-"repo": "zenstory-ai/oh-story-claudecode",
-"type": "skill",
-"dom": "Code",
-"desc": "网文写作 Agent 技能包：扫榜、拆文、大纲细纲、长短篇连载、伏笔追踪、去AI味与封面生成，适配 Claude Code / Codex 等 ｜ Agent skills for writing web novels",
-"cmd": "git clone https://github.com/zenstory-ai/oh-story-claudecode.git"
-},
-{
 "repo": "kaankiziltug/logo-design-skill",
 "type": "skill",
 "dom": "Code",
 "desc": "A comprehensive logo-design skill for Claude, Gemini CLI, Codex and other AI agents: principles, process, SVG ",
 "cmd": "git clone https://github.com/kaankiziltug/logo-design-skill.git"
+},
+{
+"repo": "zenstory-ai/oh-story-claudecode",
+"type": "skill",
+"dom": "Code",
+"desc": "网文写作 Agent 技能包：扫榜、拆文、大纲细纲、长短篇连载、伏笔追踪、去AI味与封面生成，适配 Claude Code / Codex 等 ｜ Agent skills for writing web novels",
+"cmd": "git clone https://github.com/zenstory-ai/oh-story-claudecode.git"
 },
 {
 "repo": "WenyuChiou/awesome-agentic-ai-zh",
@@ -623,18 +623,18 @@
 "cmd": "git clone https://github.com/gosom/google-maps-scraper.git"
 },
 {
-"repo": "deanpeters/Product-Manager-Skills",
-"type": "skill",
-"dom": "Code",
-"desc": "Product Management skills framework built on battle-tested methods for Claude Code, Cowork, Codex, and AI agen",
-"cmd": "git clone https://github.com/deanpeters/Product-Manager-Skills.git"
-},
-{
 "repo": "arjun988/blender-skills",
 "type": "skill",
 "dom": "Code",
 "desc": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blo",
 "cmd": "git clone https://github.com/arjun988/blender-skills.git"
+},
+{
+"repo": "deanpeters/Product-Manager-Skills",
+"type": "skill",
+"dom": "Code",
+"desc": "Product Management skills framework built on battle-tested methods for Claude Code, Cowork, Codex, and AI agen",
+"cmd": "git clone https://github.com/deanpeters/Product-Manager-Skills.git"
 },
 {
 "repo": "backnotprop/pstack",
@@ -665,18 +665,18 @@
 "cmd": "git clone https://github.com/Jakeschincariol/founder-skill.git"
 },
 {
-"repo": "sergebulaev/linkedin-skills",
-"type": "skill",
-"dom": "Automation",
-"desc": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft co",
-"cmd": "git clone https://github.com/sergebulaev/linkedin-skills.git"
-},
-{
 "repo": "EL4CTEO/blender-skills",
 "type": "skill",
 "dom": "Code",
 "desc": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: mod",
 "cmd": "git clone https://github.com/EL4CTEO/blender-skills.git"
+},
+{
+"repo": "sergebulaev/linkedin-skills",
+"type": "skill",
+"dom": "Automation",
+"desc": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft co",
+"cmd": "git clone https://github.com/sergebulaev/linkedin-skills.git"
 },
 {
 "repo": "morluto/rea",
@@ -931,18 +931,18 @@
 "cmd": "git clone https://github.com/thedaviddias/Front-End-Checklist.git"
 },
 {
-"repo": "bojieli/ai-agent-book",
-"type": "agent",
-"dom": "Docs",
-"desc": "《深入理解 AI Agent：设计原理与工程实践》（李博杰 著）开源主仓库：全书正文、编译版 PDF 与按章配套代码",
-"cmd": "git clone https://github.com/bojieli/ai-agent-book.git"
-},
-{
 "repo": "ccch1mneyyy/dsh-Go",
 "type": "agent",
 "dom": "Design",
 "desc": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
 "cmd": "git clone https://github.com/ccch1mneyyy/dsh-Go.git"
+},
+{
+"repo": "bojieli/ai-agent-book",
+"type": "agent",
+"dom": "Docs",
+"desc": "《深入理解 AI Agent：设计原理与工程实践》（李博杰 著）开源主仓库：全书正文、编译版 PDF 与按章配套代码",
+"cmd": "git clone https://github.com/bojieli/ai-agent-book.git"
 },
 {
 "repo": "HKUDS/nanobot",
@@ -1043,6 +1043,13 @@
 "cmd": "git clone https://github.com/TencentCloud/TencentDB-Agent-Memory.git"
 },
 {
+"repo": "op7418/guizang-ppt-skill",
+"type": "agent",
+"dom": "Code",
+"desc": "AI-agent Skill for generating polished HTML slide decks: editorial magazine and Swiss layouts, image prompts, ",
+"cmd": "git clone https://github.com/op7418/guizang-ppt-skill.git"
+},
+{
 "repo": "QwenLM/qwen-code",
 "type": "agent",
 "dom": "Code",
@@ -1050,11 +1057,11 @@
 "cmd": "git clone https://github.com/QwenLM/qwen-code.git"
 },
 {
-"repo": "op7418/guizang-ppt-skill",
+"repo": "walidboulanouar/freefall",
 "type": "agent",
-"dom": "Code",
-"desc": "AI-agent Skill for generating polished HTML slide decks: editorial magazine and Swiss layouts, image prompts, ",
-"cmd": "git clone https://github.com/op7418/guizang-ppt-skill.git"
+"dom": "Design",
+"desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works w",
+"cmd": "git clone https://github.com/walidboulanouar/freefall.git"
 },
 {
 "repo": "walkinglabs/learn-harness-engineering",
@@ -1090,13 +1097,6 @@
 "dom": "Data",
 "desc": "✨ AI Spreadsheet for Business",
 "cmd": "git clone https://github.com/teableio/teable.git"
-},
-{
-"repo": "walidboulanouar/freefall",
-"type": "agent",
-"dom": "Design",
-"desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works w",
-"cmd": "git clone https://github.com/walidboulanouar/freefall.git"
 },
 {
 "repo": "browser-use/browser-harness",
@@ -1148,18 +1148,18 @@
 "cmd": "git clone https://github.com/NanmiCoder/cc-haha.git"
 },
 {
-"repo": "e2b-dev/E2B",
-"type": "agent",
-"dom": "Code",
-"desc": "Open-source, secure environment with real-world tools for enterprise-grade agents.",
-"cmd": "git clone https://github.com/e2b-dev/E2B.git"
-},
-{
 "repo": "genspark-ai/genoffice",
 "type": "agent",
 "dom": "Docs",
 "desc": "Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI age",
 "cmd": "git clone https://github.com/genspark-ai/genoffice.git"
+},
+{
+"repo": "e2b-dev/E2B",
+"type": "agent",
+"dom": "Code",
+"desc": "Open-source, secure environment with real-world tools for enterprise-grade agents.",
+"cmd": "git clone https://github.com/e2b-dev/E2B.git"
 },
 {
 "repo": "waooAI/waoowaoo",
