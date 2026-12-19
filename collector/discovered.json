@@ -147,18 +147,18 @@
 "cmd": "git clone https://github.com/zhouxiaoka/autoclip.git"
 },
 {
-"repo": "czlonkowski/n8n-mcp",
-"type": "tool",
-"dom": "Communication",
-"desc": "MCP server that lets Claude, ChatGPT, Cursor and other AI assistants operate n8n: debug, edit, validate, test ",
-"cmd": "git clone https://github.com/czlonkowski/n8n-mcp.git"
-},
-{
 "repo": "1Panel-dev/MaxKB",
 "type": "tool",
 "dom": "Communication",
 "desc": "🔥 MaxKB is an open-source platform for building enterprise-grade agents.  强大易用的开源企业级智能体平台。",
 "cmd": "git clone https://github.com/1Panel-dev/MaxKB.git"
+},
+{
+"repo": "czlonkowski/n8n-mcp",
+"type": "tool",
+"dom": "Communication",
+"desc": "MCP server that lets Claude, ChatGPT, Cursor and other AI assistants operate n8n: debug, edit, validate, test ",
+"cmd": "git clone https://github.com/czlonkowski/n8n-mcp.git"
 },
 {
 "repo": "Evil0ctal/Douyin_TikTok_Download_API",
@@ -273,18 +273,18 @@
 "cmd": "git clone https://github.com/yusufkaraaslan/Skill_Seekers.git"
 },
 {
-"repo": "tonhowtf/omniget",
-"type": "tool",
-"dom": "Automation",
-"desc": "The original OmniGet. Free downloader for YouTube, music and the courses you bought (Hotmart, Udemy, Kiwify), ",
-"cmd": "git clone https://github.com/tonhowtf/omniget.git"
-},
-{
 "repo": "0x4m4/hexstrike-ai",
 "type": "tool",
 "dom": "Security",
 "desc": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomousl",
 "cmd": "git clone https://github.com/0x4m4/hexstrike-ai.git"
+},
+{
+"repo": "tonhowtf/omniget",
+"type": "tool",
+"dom": "Automation",
+"desc": "The original OmniGet. Free downloader for YouTube, music and the courses you bought (Hotmart, Udemy, Kiwify), ",
+"cmd": "git clone https://github.com/tonhowtf/omniget.git"
 },
 {
 "repo": "OpenByteInc/QuantDinger",
@@ -539,11 +539,11 @@
 "cmd": "git clone https://github.com/Jeffallan/claude-skills.git"
 },
 {
-"repo": "Jakeschincariol/replica-skill",
+"repo": "doorlessai/stickman-video-director",
 "type": "skill",
-"dom": "Code",
-"desc": "Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what",
-"cmd": "git clone https://github.com/Jakeschincariol/replica-skill.git"
+"dom": "Automation",
+"desc": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube",
+"cmd": "git clone https://github.com/doorlessai/stickman-video-director.git"
 },
 {
 "repo": "Jakeschincariol/day-trader-skill",
@@ -553,11 +553,11 @@
 "cmd": "git clone https://github.com/Jakeschincariol/day-trader-skill.git"
 },
 {
-"repo": "doorlessai/stickman-video-director",
+"repo": "Jakeschincariol/replica-skill",
 "type": "skill",
-"dom": "Automation",
-"desc": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube",
-"cmd": "git clone https://github.com/doorlessai/stickman-video-director.git"
+"dom": "Code",
+"desc": "Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what",
+"cmd": "git clone https://github.com/Jakeschincariol/replica-skill.git"
 },
 {
 "repo": "SnailSploit/Claude-Red",
@@ -1036,6 +1036,13 @@
 "cmd": "git clone https://github.com/feder-cr/Jobs_Applier_AI_Agent.git"
 },
 {
+"repo": "walidboulanouar/freefall",
+"type": "agent",
+"dom": "Design",
+"desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works w",
+"cmd": "git clone https://github.com/walidboulanouar/freefall.git"
+},
+{
 "repo": "TencentCloud/TencentDB-Agent-Memory",
 "type": "agent",
 "dom": "Code",
@@ -1052,16 +1059,9 @@
 {
 "repo": "QwenLM/qwen-code",
 "type": "agent",
-"dom": "Code",
-"desc": "An open-source AI coding agent that lives in your terminal.",
+"dom": "Automation",
+"desc": "Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (",
 "cmd": "git clone https://github.com/QwenLM/qwen-code.git"
-},
-{
-"repo": "walidboulanouar/freefall",
-"type": "agent",
-"dom": "Design",
-"desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works w",
-"cmd": "git clone https://github.com/walidboulanouar/freefall.git"
 },
 {
 "repo": "walkinglabs/learn-harness-engineering",
