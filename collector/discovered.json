@@ -28,6 +28,13 @@
 "cmd": "git clone https://github.com/koala73/worldmonitor.git"
 },
 {
+"repo": "mvanhorn/last30days-skill",
+"type": "skill",
+"dom": "Automation",
+"desc": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTo",
+"cmd": "git clone https://github.com/mvanhorn/last30days-skill.git"
+},
+{
 "repo": "ruvnet/ruflo",
 "type": "tool",
 "dom": "Code",
@@ -203,6 +210,13 @@
 "cmd": "git clone https://github.com/nukeop/nuclear.git"
 },
 {
+"repo": "kajisho5/ffmpeg-skill",
+"type": "tool",
+"dom": "Code",
+"desc": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for ",
+"cmd": "git clone https://github.com/kajisho5/ffmpeg-skill.git"
+},
+{
 "repo": "microsoft/mcp-for-beginners",
 "type": "tool",
 "dom": "Security",
@@ -215,13 +229,6 @@
 "dom": "General",
 "desc": "MCP for xiaohongshu.com",
 "cmd": "git clone https://github.com/xpzouying/xiaohongshu-mcp.git"
-},
-{
-"repo": "kajisho5/ffmpeg-skill",
-"type": "tool",
-"dom": "Code",
-"desc": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for ",
-"cmd": "git clone https://github.com/kajisho5/ffmpeg-skill.git"
 },
 {
 "repo": "MODSetter/SurfSense",
@@ -259,6 +266,13 @@
 "cmd": "git clone https://github.com/open-metadata/OpenMetadata.git"
 },
 {
+"repo": "0x4m4/hexstrike-ai",
+"type": "tool",
+"dom": "Security",
+"desc": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomousl",
+"cmd": "git clone https://github.com/0x4m4/hexstrike-ai.git"
+},
+{
 "repo": "spree/spree",
 "type": "tool",
 "dom": "Data",
@@ -271,13 +285,6 @@
 "dom": "Data",
 "desc": "Convert documentation websites, GitHub repositories, and PDFs into Claude AI skills with automatic conflict de",
 "cmd": "git clone https://github.com/yusufkaraaslan/Skill_Seekers.git"
-},
-{
-"repo": "0x4m4/hexstrike-ai",
-"type": "tool",
-"dom": "Security",
-"desc": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomousl",
-"cmd": "git clone https://github.com/0x4m4/hexstrike-ai.git"
 },
 {
 "repo": "tonhowtf/omniget",
@@ -341,13 +348,6 @@
 "dom": "Code",
 "desc": "One shared memory for every coding agent on your team. Claude Code, Cursor and Codex get a map of your code an",
 "cmd": "git clone https://github.com/trailhq/Trail-Code.git"
-},
-{
-"repo": "xinnan-tech/xiaozhi-esp32-server",
-"type": "tool",
-"dom": "Code",
-"desc": "本项目为xiaozhi-esp32提供后端服务，帮助您快速搭建ESP32设备控制服务器。Backend service for xiaozhi-esp32, helps you quickly build an ESP3",
-"cmd": "git clone https://github.com/xinnan-tech/xiaozhi-esp32-server.git"
 },
 {
 "repo": "thedotmack/claude-mem",
@@ -532,6 +532,13 @@
 "cmd": "git clone https://github.com/NevaMind-AI/memU.git"
 },
 {
+"repo": "doorlessai/stickman-video-director",
+"type": "skill",
+"dom": "Automation",
+"desc": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube",
+"cmd": "git clone https://github.com/doorlessai/stickman-video-director.git"
+},
+{
 "repo": "Jeffallan/claude-skills",
 "type": "skill",
 "dom": "Code",
@@ -539,11 +546,11 @@
 "cmd": "git clone https://github.com/Jeffallan/claude-skills.git"
 },
 {
-"repo": "doorlessai/stickman-video-director",
+"repo": "SnailSploit/Claude-Red",
 "type": "skill",
-"dom": "Automation",
-"desc": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube",
-"cmd": "git clone https://github.com/doorlessai/stickman-video-director.git"
+"dom": "Security",
+"desc": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill",
+"cmd": "git clone https://github.com/SnailSploit/Claude-Red.git"
 },
 {
 "repo": "Jakeschincariol/day-trader-skill",
@@ -558,13 +565,6 @@
 "dom": "Code",
 "desc": "Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what",
 "cmd": "git clone https://github.com/Jakeschincariol/replica-skill.git"
-},
-{
-"repo": "SnailSploit/Claude-Red",
-"type": "skill",
-"dom": "Security",
-"desc": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill",
-"cmd": "git clone https://github.com/SnailSploit/Claude-Red.git"
 },
 {
 "repo": "alchaincyf/zhangxuefeng-skill",
@@ -630,18 +630,18 @@
 "cmd": "git clone https://github.com/arjun988/blender-skills.git"
 },
 {
-"repo": "deanpeters/Product-Manager-Skills",
-"type": "skill",
-"dom": "Code",
-"desc": "Product Management skills framework built on battle-tested methods for Claude Code, Cowork, Codex, and AI agen",
-"cmd": "git clone https://github.com/deanpeters/Product-Manager-Skills.git"
-},
-{
 "repo": "backnotprop/pstack",
 "type": "skill",
 "dom": "Code",
 "desc": "Use pstack with claude, codex, pi, antigravity - Skills and principles for rigorous AI-assisted engineering",
 "cmd": "git clone https://github.com/backnotprop/pstack.git"
+},
+{
+"repo": "deanpeters/Product-Manager-Skills",
+"type": "skill",
+"dom": "Code",
+"desc": "Product Management skills framework built on battle-tested methods for Claude Code, Cowork, Codex, and AI agen",
+"cmd": "git clone https://github.com/deanpeters/Product-Manager-Skills.git"
 },
 {
 "repo": "alchaincyf/darwin-skill",
@@ -658,13 +658,6 @@
 "cmd": "git clone https://github.com/QingYunA/answer-me-with-html.git"
 },
 {
-"repo": "Jakeschincariol/founder-skill",
-"type": "skill",
-"dom": "Code",
-"desc": "Eleven free Claude skills that test a business before you launch it: a board trained on Hormozi, Thiel and Job",
-"cmd": "git clone https://github.com/Jakeschincariol/founder-skill.git"
-},
-{
 "repo": "EL4CTEO/blender-skills",
 "type": "skill",
 "dom": "Code",
@@ -672,11 +665,11 @@
 "cmd": "git clone https://github.com/EL4CTEO/blender-skills.git"
 },
 {
-"repo": "sergebulaev/linkedin-skills",
+"repo": "Jakeschincariol/founder-skill",
 "type": "skill",
-"dom": "Automation",
-"desc": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft co",
-"cmd": "git clone https://github.com/sergebulaev/linkedin-skills.git"
+"dom": "Code",
+"desc": "Eleven free Claude skills that test a business before you launch it: a board trained on Hormozi, Thiel and Job",
+"cmd": "git clone https://github.com/Jakeschincariol/founder-skill.git"
 },
 {
 "repo": "morluto/rea",
@@ -740,13 +733,6 @@
 "dom": "Code",
 "desc": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings fro",
 "cmd": "git clone https://github.com/career-ops-hq/career-ops.git"
-},
-{
-"repo": "mvanhorn/last30days-skill",
-"type": "skill",
-"dom": "Data",
-"desc": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTo",
-"cmd": "git clone https://github.com/mvanhorn/last30days-skill.git"
 },
 {
 "repo": "cathrynlavery/diagram-design",
@@ -1022,6 +1008,13 @@
 "cmd": "git clone https://github.com/Twigpine/openclaude.git"
 },
 {
+"repo": "walidboulanouar/freefall",
+"type": "agent",
+"dom": "Design",
+"desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works w",
+"cmd": "git clone https://github.com/walidboulanouar/freefall.git"
+},
+{
 "repo": "jackwener/OpenCLI",
 "type": "agent",
 "dom": "Automation",
@@ -1034,13 +1027,6 @@
 "dom": "Automation",
 "desc": "AIHawk: AI job application bot, automated job search, job hunting, auto-apply to resume-matching jobs while yo",
 "cmd": "git clone https://github.com/feder-cr/Jobs_Applier_AI_Agent.git"
-},
-{
-"repo": "walidboulanouar/freefall",
-"type": "agent",
-"dom": "Design",
-"desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works w",
-"cmd": "git clone https://github.com/walidboulanouar/freefall.git"
 },
 {
 "repo": "TencentCloud/TencentDB-Agent-Memory",
