@@ -259,18 +259,18 @@
 "cmd": "git clone https://github.com/budtmo/docker-android.git"
 },
 {
-"repo": "open-metadata/OpenMetadata",
-"type": "tool",
-"dom": "Data",
-"desc": "The Open Context Layer for Data and AI ,  OpenMetadata is the open platform for building trusted data context ",
-"cmd": "git clone https://github.com/open-metadata/OpenMetadata.git"
-},
-{
 "repo": "0x4m4/hexstrike-ai",
 "type": "tool",
 "dom": "Security",
 "desc": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomousl",
 "cmd": "git clone https://github.com/0x4m4/hexstrike-ai.git"
+},
+{
+"repo": "open-metadata/OpenMetadata",
+"type": "tool",
+"dom": "Data",
+"desc": "The Open Context Layer for Data and AI ,  OpenMetadata is the open platform for building trusted data context ",
+"cmd": "git clone https://github.com/open-metadata/OpenMetadata.git"
 },
 {
 "repo": "spree/spree",
@@ -430,7 +430,7 @@
 "repo": "elementalsouls/Claude-BugHunter",
 "type": "skill",
 "dom": "Security",
-"desc": "A Claude Code skill bundle for bug hunting and external red-team work - 87 skills, 17 slash commands, 681 disc",
+"desc": "A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disc",
 "cmd": "git clone https://github.com/elementalsouls/Claude-BugHunter.git"
 },
 {
@@ -532,20 +532,6 @@
 "cmd": "git clone https://github.com/NevaMind-AI/memU.git"
 },
 {
-"repo": "doorlessai/stickman-video-director",
-"type": "skill",
-"dom": "Automation",
-"desc": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube",
-"cmd": "git clone https://github.com/doorlessai/stickman-video-director.git"
-},
-{
-"repo": "Jeffallan/claude-skills",
-"type": "skill",
-"dom": "Code",
-"desc": "71 Specialized Skills for Full-Stack Developers. Transform Claude Code into your expert pair programmer.",
-"cmd": "git clone https://github.com/Jeffallan/claude-skills.git"
-},
-{
 "repo": "SnailSploit/Claude-Red",
 "type": "skill",
 "dom": "Security",
@@ -553,11 +539,25 @@
 "cmd": "git clone https://github.com/SnailSploit/Claude-Red.git"
 },
 {
+"repo": "doorlessai/stickman-video-director",
+"type": "skill",
+"dom": "Automation",
+"desc": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube",
+"cmd": "git clone https://github.com/doorlessai/stickman-video-director.git"
+},
+{
 "repo": "Jakeschincariol/day-trader-skill",
 "type": "skill",
 "dom": "General",
 "desc": "11 Claude skills for day trading: scan thousands of charts, track breaking news, time every entry and exit, an",
 "cmd": "git clone https://github.com/Jakeschincariol/day-trader-skill.git"
+},
+{
+"repo": "Jeffallan/claude-skills",
+"type": "skill",
+"dom": "Code",
+"desc": "71 Specialized Skills for Full-Stack Developers. Transform Claude Code into your expert pair programmer.",
+"cmd": "git clone https://github.com/Jeffallan/claude-skills.git"
 },
 {
 "repo": "Jakeschincariol/replica-skill",
@@ -595,11 +595,11 @@
 "cmd": "git clone https://github.com/kaankiziltug/logo-design-skill.git"
 },
 {
-"repo": "zenstory-ai/oh-story-claudecode",
+"repo": "zenstory-ai/oh-story",
 "type": "skill",
 "dom": "Code",
 "desc": "网文写作 Agent 技能包：扫榜、拆文、大纲细纲、长短篇连载、伏笔追踪、去AI味与封面生成，适配 Claude Code / Codex 等 ｜ Agent skills for writing web novels",
-"cmd": "git clone https://github.com/zenstory-ai/oh-story-claudecode.git"
+"cmd": "git clone https://github.com/zenstory-ai/oh-story.git"
 },
 {
 "repo": "WenyuChiou/awesome-agentic-ai-zh",
@@ -644,6 +644,13 @@
 "cmd": "git clone https://github.com/deanpeters/Product-Manager-Skills.git"
 },
 {
+"repo": "Leonxlnx/cinetic",
+"type": "skill",
+"dom": "Code",
+"desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
+"cmd": "git clone https://github.com/Leonxlnx/cinetic.git"
+},
+{
 "repo": "alchaincyf/darwin-skill",
 "type": "skill",
 "dom": "Code",
@@ -663,13 +670,6 @@
 "dom": "Code",
 "desc": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: mod",
 "cmd": "git clone https://github.com/EL4CTEO/blender-skills.git"
-},
-{
-"repo": "Jakeschincariol/founder-skill",
-"type": "skill",
-"dom": "Code",
-"desc": "Eleven free Claude skills that test a business before you launch it: a board trained on Hormozi, Thiel and Job",
-"cmd": "git clone https://github.com/Jakeschincariol/founder-skill.git"
 },
 {
 "repo": "morluto/rea",
@@ -787,7 +787,7 @@
 "repo": "sickn33/agentic-awesome-skills",
 "type": "skill",
 "dom": "Code",
-"desc": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog dis",
+"desc": "3,882+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog dis",
 "cmd": "git clone https://github.com/sickn33/agentic-awesome-skills.git"
 },
 {
@@ -840,18 +840,18 @@
 "cmd": "git clone https://github.com/NVIDIA/SkillSpector.git"
 },
 {
-"repo": "phuryn/pm-skills",
-"type": "skill",
-"dom": "Code",
-"desc": "PM Skills Marketplace: 100+ agentic skills, commands, and plugins — from discovery to strategy, execution, lau",
-"cmd": "git clone https://github.com/phuryn/pm-skills.git"
-},
-{
 "repo": "citrolabs/ego-lite",
 "type": "agent",
 "dom": "Automation",
 "desc": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state wi",
 "cmd": "git clone https://github.com/citrolabs/ego-lite.git"
+},
+{
+"repo": "phuryn/pm-skills",
+"type": "skill",
+"dom": "Code",
+"desc": "PM Skills Marketplace: 100+ agentic skills, commands, and plugins — from discovery to strategy, execution, lau",
+"cmd": "git clone https://github.com/phuryn/pm-skills.git"
 },
 {
 "repo": "agentskills/agentskills",
@@ -987,6 +987,13 @@
 "cmd": "git clone https://github.com/agentscope-ai/QwenPaw.git"
 },
 {
+"repo": "walidboulanouar/freefall",
+"type": "agent",
+"dom": "Design",
+"desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works w",
+"cmd": "git clone https://github.com/walidboulanouar/freefall.git"
+},
+{
 "repo": "trycua/cua",
 "type": "agent",
 "dom": "Data",
@@ -1008,13 +1015,6 @@
 "cmd": "git clone https://github.com/Twigpine/openclaude.git"
 },
 {
-"repo": "walidboulanouar/freefall",
-"type": "agent",
-"dom": "Design",
-"desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works w",
-"cmd": "git clone https://github.com/walidboulanouar/freefall.git"
-},
-{
 "repo": "jackwener/OpenCLI",
 "type": "agent",
 "dom": "Automation",
@@ -1029,18 +1029,18 @@
 "cmd": "git clone https://github.com/feder-cr/Jobs_Applier_AI_Agent.git"
 },
 {
-"repo": "TencentCloud/TencentDB-Agent-Memory",
-"type": "agent",
-"dom": "Code",
-"desc": "TencentDB Agent Memory is a team-level memory hub for AI Agents — turning conversations, docs, and code into f",
-"cmd": "git clone https://github.com/TencentCloud/TencentDB-Agent-Memory.git"
-},
-{
 "repo": "op7418/guizang-ppt-skill",
 "type": "agent",
 "dom": "Code",
 "desc": "AI-agent Skill for generating polished HTML slide decks: editorial magazine and Swiss layouts, image prompts, ",
 "cmd": "git clone https://github.com/op7418/guizang-ppt-skill.git"
+},
+{
+"repo": "TencentCloud/TencentDB-Agent-Memory",
+"type": "agent",
+"dom": "Code",
+"desc": "TencentDB Agent Memory is a team-level memory hub for AI Agents — turning conversations, docs, and code into f",
+"cmd": "git clone https://github.com/TencentCloud/TencentDB-Agent-Memory.git"
 },
 {
 "repo": "QwenLM/qwen-code",
@@ -1064,18 +1064,18 @@
 "cmd": "git clone https://github.com/different-ai/openwork.git"
 },
 {
-"repo": "liyupi/ai-guide",
-"type": "agent",
-"dom": "Code",
-"desc": "程序员鱼皮的 AI 资源大全 + Vibe Coding 零基础教程，分享 OpenClaw 保姆级教程、大模型玩法（DeepSeek / GPT / Gemini / Claude / GLM）、最新 AI 资讯、Pr",
-"cmd": "git clone https://github.com/liyupi/ai-guide.git"
-},
-{
 "repo": "1jehuang/jcode",
 "type": "agent",
 "dom": "Code",
 "desc": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
 "cmd": "git clone https://github.com/1jehuang/jcode.git"
+},
+{
+"repo": "liyupi/ai-guide",
+"type": "agent",
+"dom": "Code",
+"desc": "程序员鱼皮的 AI 资源大全 + Vibe Coding 零基础教程，分享 OpenClaw 保姆级教程、大模型玩法（DeepSeek / GPT / Gemini / Claude / GLM）、最新 AI 资讯、Pr",
+"cmd": "git clone https://github.com/liyupi/ai-guide.git"
 },
 {
 "repo": "teableio/teable",
