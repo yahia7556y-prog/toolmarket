@@ -7,18 +7,18 @@
 "cmd": "git clone https://github.com/n8n-io/n8n.git"
 },
 {
-"repo": "google-gemini/gemini-cli",
-"type": "tool",
-"dom": "General",
-"desc": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
-"cmd": "git clone https://github.com/google-gemini/gemini-cli.git"
-},
-{
 "repo": "D4Vinci/Scrapling",
 "type": "tool",
 "dom": "Data",
 "desc": "🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't ",
 "cmd": "git clone https://github.com/D4Vinci/Scrapling.git"
+},
+{
+"repo": "google-gemini/gemini-cli",
+"type": "tool",
+"dom": "General",
+"desc": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
+"cmd": "git clone https://github.com/google-gemini/gemini-cli.git"
 },
 {
 "repo": "koala73/worldmonitor",
@@ -595,6 +595,13 @@
 "cmd": "git clone https://github.com/kaankiziltug/logo-design-skill.git"
 },
 {
+"repo": "Leonxlnx/cinetic",
+"type": "skill",
+"dom": "Code",
+"desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
+"cmd": "git clone https://github.com/Leonxlnx/cinetic.git"
+},
+{
 "repo": "zenstory-ai/oh-story",
 "type": "skill",
 "dom": "Code",
@@ -609,6 +616,13 @@
 "cmd": "git clone https://github.com/WenyuChiou/awesome-agentic-ai-zh.git"
 },
 {
+"repo": "arjun988/blender-skills",
+"type": "skill",
+"dom": "Code",
+"desc": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blo",
+"cmd": "git clone https://github.com/arjun988/blender-skills.git"
+},
+{
 "repo": "alchaincyf/huashu-art-motion",
 "type": "skill",
 "dom": "Code",
@@ -619,15 +633,8 @@
 "repo": "gosom/google-maps-scraper",
 "type": "skill",
 "dom": "Data",
-"desc": "Open-source Google Maps scraper for business listings. Export phone numbers, websites, ratings, and reviews to",
+"desc": "Open-source Google Maps scraper for business listings. Export phone numbers, websites, ratings, emails, social",
 "cmd": "git clone https://github.com/gosom/google-maps-scraper.git"
-},
-{
-"repo": "arjun988/blender-skills",
-"type": "skill",
-"dom": "Code",
-"desc": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blo",
-"cmd": "git clone https://github.com/arjun988/blender-skills.git"
 },
 {
 "repo": "backnotprop/pstack",
@@ -642,13 +649,6 @@
 "dom": "Code",
 "desc": "Product Management skills framework built on battle-tested methods for Claude Code, Cowork, Codex, and AI agen",
 "cmd": "git clone https://github.com/deanpeters/Product-Manager-Skills.git"
-},
-{
-"repo": "Leonxlnx/cinetic",
-"type": "skill",
-"dom": "Code",
-"desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
-"cmd": "git clone https://github.com/Leonxlnx/cinetic.git"
 },
 {
 "repo": "alchaincyf/darwin-skill",
@@ -724,7 +724,7 @@
 "repo": "heygen-com/hyperframes",
 "type": "skill",
 "dom": "Code",
-"desc": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or ",
+"desc": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFr",
 "cmd": "git clone https://github.com/heygen-com/hyperframes.git"
 },
 {
@@ -780,14 +780,14 @@
 "repo": "VoltAgent/awesome-openclaw-skills",
 "type": "skill",
 "dom": "General",
-"desc": "The awesome collection of OpenClaw skills. 5,400+ skills filtered and categorized from the official OpenClaw S",
+"desc": "A collection of OpenClaw skills selected from 6,000+ entries in ClawHub, the official OpenClaw skills registry",
 "cmd": "git clone https://github.com/VoltAgent/awesome-openclaw-skills.git"
 },
 {
 "repo": "sickn33/agentic-awesome-skills",
 "type": "skill",
 "dom": "Code",
-"desc": "3,882+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog dis",
+"desc": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog dis",
 "cmd": "git clone https://github.com/sickn33/agentic-awesome-skills.git"
 },
 {
@@ -919,8 +919,8 @@
 {
 "repo": "ccch1mneyyy/dsh-Go",
 "type": "agent",
-"dom": "Design",
-"desc": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+"dom": "Code",
+"desc": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
 "cmd": "git clone https://github.com/ccch1mneyyy/dsh-Go.git"
 },
 {
@@ -952,6 +952,13 @@
 "cmd": "git clone https://github.com/siyuan-note/siyuan.git"
 },
 {
+"repo": "HKUDS/Vibe-Trading",
+"type": "agent",
+"dom": "General",
+"desc": "\"Vibe-Trading: Your Personal Trading Agent\"",
+"cmd": "git clone https://github.com/HKUDS/Vibe-Trading.git"
+},
+{
 "repo": "can1357/oh-my-pi",
 "type": "agent",
 "dom": "Code",
@@ -966,13 +973,6 @@
 "cmd": "git clone https://github.com/codewhale-hq/Codewhale.git"
 },
 {
-"repo": "HKUDS/Vibe-Trading",
-"type": "agent",
-"dom": "General",
-"desc": "\"Vibe-Trading: Your Personal Trading Agent\"",
-"cmd": "git clone https://github.com/HKUDS/Vibe-Trading.git"
-},
-{
 "repo": "CopilotKit/CopilotKit",
 "type": "agent",
 "dom": "Communication",
@@ -980,18 +980,18 @@
 "cmd": "git clone https://github.com/CopilotKit/CopilotKit.git"
 },
 {
-"repo": "agentscope-ai/QwenPaw",
-"type": "agent",
-"dom": "Communication",
-"desc": "Your Personal AI Assistant; easy to install, deploy on your own machine or on the cloud; supports multiple cha",
-"cmd": "git clone https://github.com/agentscope-ai/QwenPaw.git"
-},
-{
 "repo": "walidboulanouar/freefall",
 "type": "agent",
 "dom": "Design",
 "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works w",
 "cmd": "git clone https://github.com/walidboulanouar/freefall.git"
+},
+{
+"repo": "agentscope-ai/QwenPaw",
+"type": "agent",
+"dom": "Communication",
+"desc": "Your Personal AI Assistant; easy to install, deploy on your own machine or on the cloud; supports multiple cha",
+"cmd": "git clone https://github.com/agentscope-ai/QwenPaw.git"
 },
 {
 "repo": "trycua/cua",
