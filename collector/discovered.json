@@ -168,18 +168,18 @@
 "cmd": "git clone https://github.com/czlonkowski/n8n-mcp.git"
 },
 {
-"repo": "Evil0ctal/Douyin_TikTok_Download_API",
-"type": "tool",
-"dom": "Data",
-"desc": "🚀 自托管的抖音、TikTok 数据采集与无水印视频下载 API，支持 AI agent 通过 MCP 调用与离线语音转文字，Docker 一键部署。| Self-hosted TikTok & Douyin scrap",
-"cmd": "git clone https://github.com/Evil0ctal/Douyin_TikTok_Download_API.git"
-},
-{
 "repo": "apify/apify-mcp-server",
 "type": "tool",
 "dom": "Data",
 "desc": "The Apify MCP server enables your AI agents to extract data from social media, search engines, maps, e-commerc",
 "cmd": "git clone https://github.com/apify/apify-mcp-server.git"
+},
+{
+"repo": "Evil0ctal/Douyin_TikTok_Download_API",
+"type": "tool",
+"dom": "Data",
+"desc": "🚀 自托管的抖音、TikTok 数据采集与无水印视频下载 API，支持 AI agent 通过 MCP 调用与离线语音转文字，Docker 一键部署。| Self-hosted TikTok & Douyin scrap",
+"cmd": "git clone https://github.com/Evil0ctal/Douyin_TikTok_Download_API.git"
 },
 {
 "repo": "modelscope/FunASR",
@@ -252,18 +252,18 @@
 "cmd": "git clone https://github.com/liketrek/TREK.git"
 },
 {
-"repo": "budtmo/docker-android",
-"type": "agent",
-"dom": "Code",
-"desc": "Android in docker solution with noVNC supported, video recording, mcp server and AI-agent",
-"cmd": "git clone https://github.com/budtmo/docker-android.git"
-},
-{
 "repo": "0x4m4/hexstrike-ai",
 "type": "tool",
 "dom": "Security",
 "desc": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomousl",
 "cmd": "git clone https://github.com/0x4m4/hexstrike-ai.git"
+},
+{
+"repo": "budtmo/docker-android",
+"type": "agent",
+"dom": "Code",
+"desc": "Android in docker solution with noVNC supported, video recording, mcp server and AI-agent",
+"cmd": "git clone https://github.com/budtmo/docker-android.git"
 },
 {
 "repo": "open-metadata/OpenMetadata",
@@ -532,18 +532,18 @@
 "cmd": "git clone https://github.com/NevaMind-AI/memU.git"
 },
 {
-"repo": "SnailSploit/Claude-Red",
-"type": "skill",
-"dom": "Security",
-"desc": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill",
-"cmd": "git clone https://github.com/SnailSploit/Claude-Red.git"
-},
-{
 "repo": "doorlessai/stickman-video-director",
 "type": "skill",
 "dom": "Automation",
 "desc": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube",
 "cmd": "git clone https://github.com/doorlessai/stickman-video-director.git"
+},
+{
+"repo": "SnailSploit/Claude-Red",
+"type": "skill",
+"dom": "Security",
+"desc": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill",
+"cmd": "git clone https://github.com/SnailSploit/Claude-Red.git"
 },
 {
 "repo": "Jakeschincariol/day-trader-skill",
@@ -553,6 +553,13 @@
 "cmd": "git clone https://github.com/Jakeschincariol/day-trader-skill.git"
 },
 {
+"repo": "Jakeschincariol/replica-skill",
+"type": "skill",
+"dom": "Code",
+"desc": "Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what",
+"cmd": "git clone https://github.com/Jakeschincariol/replica-skill.git"
+},
+{
 "repo": "Jeffallan/claude-skills",
 "type": "skill",
 "dom": "Code",
@@ -560,11 +567,11 @@
 "cmd": "git clone https://github.com/Jeffallan/claude-skills.git"
 },
 {
-"repo": "Jakeschincariol/replica-skill",
+"repo": "Leonxlnx/cinetic",
 "type": "skill",
 "dom": "Code",
-"desc": "Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what",
-"cmd": "git clone https://github.com/Jakeschincariol/replica-skill.git"
+"desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
+"cmd": "git clone https://github.com/Leonxlnx/cinetic.git"
 },
 {
 "repo": "alchaincyf/zhangxuefeng-skill",
@@ -593,13 +600,6 @@
 "dom": "Code",
 "desc": "A comprehensive logo-design skill for Claude, Gemini CLI, Codex and other AI agents: principles, process, SVG ",
 "cmd": "git clone https://github.com/kaankiziltug/logo-design-skill.git"
-},
-{
-"repo": "Leonxlnx/cinetic",
-"type": "skill",
-"dom": "Code",
-"desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
-"cmd": "git clone https://github.com/Leonxlnx/cinetic.git"
 },
 {
 "repo": "zenstory-ai/oh-story",
@@ -651,18 +651,18 @@
 "cmd": "git clone https://github.com/deanpeters/Product-Manager-Skills.git"
 },
 {
+"repo": "xingkongliang/skills-manager",
+"type": "skill",
+"dom": "Code",
+"desc": "A lightweight desktop app to manage, sync, and organize AI agent skills across 50+ coding tools — Claude Code,",
+"cmd": "git clone https://github.com/xingkongliang/skills-manager.git"
+},
+{
 "repo": "alchaincyf/darwin-skill",
 "type": "skill",
 "dom": "Code",
 "desc": "达尔文.skill —— 一个让你的Skill无限进化的系统：评估→改进→测试→保留或回滚 | Autoresearch-inspired autonomous skill optimization for Claude",
 "cmd": "git clone https://github.com/alchaincyf/darwin-skill.git"
-},
-{
-"repo": "QingYunA/answer-me-with-html",
-"type": "skill",
-"dom": "Code",
-"desc": "Answer me with HTML — an agent skill that answers hard questions with a one-page HTML you can actually read. 让",
-"cmd": "git clone https://github.com/QingYunA/answer-me-with-html.git"
 },
 {
 "repo": "EL4CTEO/blender-skills",
@@ -735,18 +735,18 @@
 "cmd": "git clone https://github.com/career-ops-hq/career-ops.git"
 },
 {
-"repo": "cathrynlavery/diagram-design",
-"type": "skill",
-"dom": "Data",
-"desc": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diag",
-"cmd": "git clone https://github.com/cathrynlavery/diagram-design.git"
-},
-{
 "repo": "blader/humanizer",
 "type": "skill",
 "dom": "Code",
 "desc": "Agent skill that removes signs of AI-generated writing from text",
 "cmd": "git clone https://github.com/blader/humanizer.git"
+},
+{
+"repo": "cathrynlavery/diagram-design",
+"type": "skill",
+"dom": "Data",
+"desc": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diag",
+"cmd": "git clone https://github.com/cathrynlavery/diagram-design.git"
 },
 {
 "repo": "emilkowalski/skills",
@@ -777,18 +777,18 @@
 "cmd": "git clone https://github.com/CherryHQ/cherry-studio.git"
 },
 {
+"repo": "sickn33/agentic-awesome-skills",
+"type": "skill",
+"dom": "Code",
+"desc": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog dis",
+"cmd": "git clone https://github.com/sickn33/agentic-awesome-skills.git"
+},
+{
 "repo": "VoltAgent/awesome-openclaw-skills",
 "type": "skill",
 "dom": "General",
 "desc": "A collection of OpenClaw skills selected from 6,000+ entries in ClawHub, the official OpenClaw skills registry",
 "cmd": "git clone https://github.com/VoltAgent/awesome-openclaw-skills.git"
-},
-{
-"repo": "sickn33/agentic-awesome-skills",
-"type": "skill",
-"dom": "Code",
-"desc": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog dis",
-"cmd": "git clone https://github.com/sickn33/agentic-awesome-skills.git"
 },
 {
 "repo": "github/awesome-copilot",
@@ -973,18 +973,18 @@
 "cmd": "git clone https://github.com/codewhale-hq/Codewhale.git"
 },
 {
-"repo": "CopilotKit/CopilotKit",
-"type": "agent",
-"dom": "Communication",
-"desc": "The Frontend Stack for Agents & Generative UI. React, Angular, Mobile, Slack, and more.  Makers of the AG-UI P",
-"cmd": "git clone https://github.com/CopilotKit/CopilotKit.git"
-},
-{
 "repo": "walidboulanouar/freefall",
 "type": "agent",
 "dom": "Design",
 "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works w",
 "cmd": "git clone https://github.com/walidboulanouar/freefall.git"
+},
+{
+"repo": "CopilotKit/CopilotKit",
+"type": "agent",
+"dom": "Communication",
+"desc": "The Frontend Stack for Agents & Generative UI. React, Angular, Mobile, Slack, and more.  Makers of the AG-UI P",
+"cmd": "git clone https://github.com/CopilotKit/CopilotKit.git"
 },
 {
 "repo": "agentscope-ai/QwenPaw",
