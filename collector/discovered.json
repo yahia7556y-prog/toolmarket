@@ -245,18 +245,18 @@
 "cmd": "git clone https://github.com/triggerdotdev/trigger.dev.git"
 },
 {
-"repo": "liketrek/TREK",
-"type": "tool",
-"dom": "Code",
-"desc": "The most complete open-source travel planner: real-time collaboration, bookings, budgets, packing lists, journ",
-"cmd": "git clone https://github.com/liketrek/TREK.git"
-},
-{
 "repo": "0x4m4/hexstrike-ai",
 "type": "tool",
 "dom": "Security",
 "desc": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomousl",
 "cmd": "git clone https://github.com/0x4m4/hexstrike-ai.git"
+},
+{
+"repo": "liketrek/TREK",
+"type": "tool",
+"dom": "Code",
+"desc": "The most complete open-source travel planner: real-time collaboration, bookings, budgets, packing lists, journ",
+"cmd": "git clone https://github.com/liketrek/TREK.git"
 },
 {
 "repo": "budtmo/docker-android",
@@ -350,18 +350,18 @@
 "cmd": "git clone https://github.com/trailhq/Trail-Code.git"
 },
 {
-"repo": "thedotmack/claude-mem",
-"type": "skill",
-"dom": "Data",
-"desc": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, com",
-"cmd": "git clone https://github.com/thedotmack/claude-mem.git"
-},
-{
 "repo": "paperclipai/paperclip",
 "type": "skill",
 "dom": "Automation",
 "desc": "The open-source app everyone uses to manage agents at work",
 "cmd": "git clone https://github.com/paperclipai/paperclip.git"
+},
+{
+"repo": "thedotmack/claude-mem",
+"type": "skill",
+"dom": "Data",
+"desc": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, com",
+"cmd": "git clone https://github.com/thedotmack/claude-mem.git"
 },
 {
 "repo": "tt-a1i/archify",
@@ -469,18 +469,18 @@
 "cmd": "git clone https://github.com/OthmanAdi/planning-with-files.git"
 },
 {
-"repo": "JimLiu/baoyu-skills",
-"type": "skill",
-"dom": "Code",
-"desc": "baoyu-skills",
-"cmd": "git clone https://github.com/JimLiu/baoyu-skills.git"
-},
-{
 "repo": "Vincentwei1021/video-shotcraft",
 "type": "skill",
 "dom": "Code",
 "desc": "AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe car",
 "cmd": "git clone https://github.com/Vincentwei1021/video-shotcraft.git"
+},
+{
+"repo": "JimLiu/baoyu-skills",
+"type": "skill",
+"dom": "Code",
+"desc": "baoyu-skills",
+"cmd": "git clone https://github.com/JimLiu/baoyu-skills.git"
 },
 {
 "repo": "google/elephant-goldfish-model",
@@ -532,18 +532,18 @@
 "cmd": "git clone https://github.com/NevaMind-AI/memU.git"
 },
 {
-"repo": "doorlessai/stickman-video-director",
-"type": "skill",
-"dom": "Automation",
-"desc": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube",
-"cmd": "git clone https://github.com/doorlessai/stickman-video-director.git"
-},
-{
 "repo": "SnailSploit/Claude-Red",
 "type": "skill",
 "dom": "Security",
 "desc": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill",
 "cmd": "git clone https://github.com/SnailSploit/Claude-Red.git"
+},
+{
+"repo": "doorlessai/stickman-video-director",
+"type": "skill",
+"dom": "Automation",
+"desc": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube",
+"cmd": "git clone https://github.com/doorlessai/stickman-video-director.git"
 },
 {
 "repo": "Jakeschincariol/day-trader-skill",
@@ -572,6 +572,13 @@
 "dom": "Code",
 "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
 "cmd": "git clone https://github.com/Leonxlnx/cinetic.git"
+},
+{
+"repo": "tradermonty/claude-trading-skills",
+"type": "skill",
+"dom": "Code",
+"desc": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars,",
+"cmd": "git clone https://github.com/tradermonty/claude-trading-skills.git"
 },
 {
 "repo": "alchaincyf/zhangxuefeng-skill",
@@ -623,6 +630,13 @@
 "cmd": "git clone https://github.com/arjun988/blender-skills.git"
 },
 {
+"repo": "backnotprop/pstack",
+"type": "skill",
+"dom": "Code",
+"desc": "Use pstack with claude, codex, pi, antigravity - Skills and principles for rigorous AI-assisted engineering",
+"cmd": "git clone https://github.com/backnotprop/pstack.git"
+},
+{
 "repo": "alchaincyf/huashu-art-motion",
 "type": "skill",
 "dom": "Code",
@@ -635,13 +649,6 @@
 "dom": "Data",
 "desc": "Open-source Google Maps scraper for business listings. Export phone numbers, websites, ratings, emails, social",
 "cmd": "git clone https://github.com/gosom/google-maps-scraper.git"
-},
-{
-"repo": "backnotprop/pstack",
-"type": "skill",
-"dom": "Code",
-"desc": "Use pstack with claude, codex, pi, antigravity - Skills and principles for rigorous AI-assisted engineering",
-"cmd": "git clone https://github.com/backnotprop/pstack.git"
 },
 {
 "repo": "deanpeters/Product-Manager-Skills",
@@ -663,13 +670,6 @@
 "dom": "Code",
 "desc": "达尔文.skill —— 一个让你的Skill无限进化的系统：评估→改进→测试→保留或回滚 | Autoresearch-inspired autonomous skill optimization for Claude",
 "cmd": "git clone https://github.com/alchaincyf/darwin-skill.git"
-},
-{
-"repo": "EL4CTEO/blender-skills",
-"type": "skill",
-"dom": "Code",
-"desc": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: mod",
-"cmd": "git clone https://github.com/EL4CTEO/blender-skills.git"
 },
 {
 "repo": "morluto/rea",
@@ -770,18 +770,18 @@
 "cmd": "git clone https://github.com/alibaba/open-code-review.git"
 },
 {
-"repo": "CherryHQ/cherry-studio",
-"type": "skill",
-"dom": "General",
-"desc": "Your AI workspace for models, agents, and productivity.",
-"cmd": "git clone https://github.com/CherryHQ/cherry-studio.git"
-},
-{
 "repo": "sickn33/agentic-awesome-skills",
 "type": "skill",
 "dom": "Code",
-"desc": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog dis",
+"desc": "3,925+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog dis",
 "cmd": "git clone https://github.com/sickn33/agentic-awesome-skills.git"
+},
+{
+"repo": "CherryHQ/cherry-studio",
+"type": "skill",
+"dom": "Automation",
+"desc": "Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and c",
+"cmd": "git clone https://github.com/CherryHQ/cherry-studio.git"
 },
 {
 "repo": "VoltAgent/awesome-openclaw-skills",
@@ -959,6 +959,13 @@
 "cmd": "git clone https://github.com/HKUDS/Vibe-Trading.git"
 },
 {
+"repo": "walidboulanouar/freefall",
+"type": "agent",
+"dom": "Design",
+"desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works w",
+"cmd": "git clone https://github.com/walidboulanouar/freefall.git"
+},
+{
 "repo": "can1357/oh-my-pi",
 "type": "agent",
 "dom": "Code",
@@ -969,15 +976,8 @@
 "repo": "codewhale-hq/Codewhale",
 "type": "agent",
 "dom": "Code",
-"desc": "Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-agent fleets, MCP & plugins, OS",
+"desc": "Open-source agent for terminal, web, and desktop. Contributions always welcome!",
 "cmd": "git clone https://github.com/codewhale-hq/Codewhale.git"
-},
-{
-"repo": "walidboulanouar/freefall",
-"type": "agent",
-"dom": "Design",
-"desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works w",
-"cmd": "git clone https://github.com/walidboulanouar/freefall.git"
 },
 {
 "repo": "CopilotKit/CopilotKit",
@@ -1011,7 +1011,7 @@
 "repo": "Twigpine/openclaude",
 "type": "agent",
 "dom": "General",
-"desc": "runs anywhere. uses anything",
+"desc": "Open terminal for any LLM",
 "cmd": "git clone https://github.com/Twigpine/openclaude.git"
 },
 {
@@ -1060,7 +1060,7 @@
 "repo": "different-ai/openwork",
 "type": "agent",
 "dom": "Code",
-"desc": "The open-source alternative to Claude Cowork (powered by opencode)",
+"desc": "The open-source alternative to Anthropic Work Suite (Claude Cowork, Duet, Claude Tag)",
 "cmd": "git clone https://github.com/different-ai/openwork.git"
 },
 {
