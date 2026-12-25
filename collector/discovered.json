@@ -29,7 +29,7 @@
 },
 {
 "repo": "mvanhorn/last30days-skill",
-"type": "skill",
+"type": "agent",
 "dom": "Automation",
 "desc": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTo",
 "cmd": "git clone https://github.com/mvanhorn/last30days-skill.git"
@@ -416,7 +416,7 @@
 "repo": "wshobson/agents",
 "type": "skill",
 "dom": "Code",
-"desc": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Co",
+"desc": "Marketplace of plugins, agents, skills, and commands for Claude Code, Codex, Cursor, OpenCode, Antigravity, Gi",
 "cmd": "git clone https://github.com/wshobson/agents.git"
 },
 {
@@ -462,18 +462,18 @@
 "cmd": "git clone https://github.com/nanocoai/nanoclaw.git"
 },
 {
-"repo": "OthmanAdi/planning-with-files",
-"type": "skill",
-"dom": "Code",
-"desc": "Planning with Files (PWF) is a Markdown planning skill for AI coding agents. Resume work after a context reset",
-"cmd": "git clone https://github.com/OthmanAdi/planning-with-files.git"
-},
-{
 "repo": "Vincentwei1021/video-shotcraft",
 "type": "skill",
 "dom": "Code",
 "desc": "AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe car",
 "cmd": "git clone https://github.com/Vincentwei1021/video-shotcraft.git"
+},
+{
+"repo": "OthmanAdi/planning-with-files",
+"type": "skill",
+"dom": "Code",
+"desc": "Planning with Files (PWF) is a Markdown planning skill for AI coding agents. Resume work after a context reset",
+"cmd": "git clone https://github.com/OthmanAdi/planning-with-files.git"
 },
 {
 "repo": "JimLiu/baoyu-skills",
@@ -532,18 +532,18 @@
 "cmd": "git clone https://github.com/NevaMind-AI/memU.git"
 },
 {
-"repo": "SnailSploit/Claude-Red",
-"type": "skill",
-"dom": "Security",
-"desc": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill",
-"cmd": "git clone https://github.com/SnailSploit/Claude-Red.git"
-},
-{
 "repo": "doorlessai/stickman-video-director",
 "type": "skill",
 "dom": "Automation",
 "desc": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube",
 "cmd": "git clone https://github.com/doorlessai/stickman-video-director.git"
+},
+{
+"repo": "SnailSploit/Claude-Red",
+"type": "skill",
+"dom": "Security",
+"desc": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill",
+"cmd": "git clone https://github.com/SnailSploit/Claude-Red.git"
 },
 {
 "repo": "Jakeschincariol/day-trader-skill",
@@ -616,18 +616,18 @@
 "cmd": "git clone https://github.com/zenstory-ai/oh-story.git"
 },
 {
-"repo": "WenyuChiou/awesome-agentic-ai-zh",
-"type": "skill",
-"dom": "Code",
-"desc": "A trilingual (繁中 / English / 简中) learning roadmap for agentic AI: from LLM basics to multi-agent systems, with",
-"cmd": "git clone https://github.com/WenyuChiou/awesome-agentic-ai-zh.git"
-},
-{
 "repo": "arjun988/blender-skills",
 "type": "skill",
 "dom": "Code",
 "desc": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blo",
 "cmd": "git clone https://github.com/arjun988/blender-skills.git"
+},
+{
+"repo": "WenyuChiou/awesome-agentic-ai-zh",
+"type": "skill",
+"dom": "Code",
+"desc": "A trilingual (繁中 / English / 简中) learning roadmap for agentic AI: from LLM basics to multi-agent systems, with",
+"cmd": "git clone https://github.com/WenyuChiou/awesome-agentic-ai-zh.git"
 },
 {
 "repo": "backnotprop/pstack",
@@ -665,11 +665,11 @@
 "cmd": "git clone https://github.com/xingkongliang/skills-manager.git"
 },
 {
-"repo": "alchaincyf/darwin-skill",
+"repo": "EL4CTEO/blender-skills",
 "type": "skill",
 "dom": "Code",
-"desc": "达尔文.skill —— 一个让你的Skill无限进化的系统：评估→改进→测试→保留或回滚 | Autoresearch-inspired autonomous skill optimization for Claude",
-"cmd": "git clone https://github.com/alchaincyf/darwin-skill.git"
+"desc": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: mod",
+"cmd": "git clone https://github.com/EL4CTEO/blender-skills.git"
 },
 {
 "repo": "morluto/rea",
@@ -714,18 +714,18 @@
 "cmd": "git clone https://github.com/addyosmani/agent-skills.git"
 },
 {
-"repo": "nexu-io/open-design",
-"type": "skill",
-"dom": "Code",
-"desc": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websi",
-"cmd": "git clone https://github.com/nexu-io/open-design.git"
-},
-{
 "repo": "heygen-com/hyperframes",
 "type": "skill",
 "dom": "Code",
 "desc": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFr",
 "cmd": "git clone https://github.com/heygen-com/hyperframes.git"
+},
+{
+"repo": "nexu-io/open-design",
+"type": "skill",
+"dom": "Code",
+"desc": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websi",
+"cmd": "git clone https://github.com/nexu-io/open-design.git"
 },
 {
 "repo": "career-ops-hq/career-ops",
@@ -756,13 +756,6 @@
 "cmd": "git clone https://github.com/emilkowalski/skills.git"
 },
 {
-"repo": "hesreallyhim/awesome-claude-code",
-"type": "skill",
-"dom": "Code",
-"desc": "A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undispute",
-"cmd": "git clone https://github.com/hesreallyhim/awesome-claude-code.git"
-},
-{
 "repo": "alibaba/open-code-review",
 "type": "skill",
 "dom": "Data",
@@ -770,10 +763,17 @@
 "cmd": "git clone https://github.com/alibaba/open-code-review.git"
 },
 {
+"repo": "hesreallyhim/awesome-claude-code",
+"type": "skill",
+"dom": "Code",
+"desc": "A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undispute",
+"cmd": "git clone https://github.com/hesreallyhim/awesome-claude-code.git"
+},
+{
 "repo": "sickn33/agentic-awesome-skills",
 "type": "skill",
 "dom": "Code",
-"desc": "3,925+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog dis",
+"desc": "3,946+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog dis",
 "cmd": "git clone https://github.com/sickn33/agentic-awesome-skills.git"
 },
 {
@@ -815,15 +815,8 @@
 "repo": "topoteretes/cognee",
 "type": "skill",
 "dom": "Data",
-"desc": "Cognee is the open-source agent memory SDK. Give your AI agents persistent long-term for free",
+"desc": "Cognee: AI Memory for Agents",
 "cmd": "git clone https://github.com/topoteretes/cognee.git"
-},
-{
-"repo": "googleworkspace/cli",
-"type": "agent",
-"dom": "Automation",
-"desc": " Community CLI for Google Workspace APIs.",
-"cmd": "git clone https://github.com/googleworkspace/cli.git"
 },
 {
 "repo": "lemomo-ai/lemo-opuscar",
@@ -831,6 +824,13 @@
 "dom": "Code",
 "desc": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style pr",
 "cmd": "git clone https://github.com/lemomo-ai/lemo-opuscar.git"
+},
+{
+"repo": "googleworkspace/cli",
+"type": "agent",
+"dom": "Automation",
+"desc": " Community CLI for Google Workspace APIs.",
+"cmd": "git clone https://github.com/googleworkspace/cli.git"
 },
 {
 "repo": "NVIDIA/SkillSpector",
@@ -910,18 +910,18 @@
 "cmd": "git clone https://github.com/ZhuLinsen/daily_stock_analysis.git"
 },
 {
-"repo": "thedaviddias/Front-End-Checklist",
-"type": "agent",
-"dom": "Code",
-"desc": "🗂 The essential checklist for modern web development, for humans and AI agents",
-"cmd": "git clone https://github.com/thedaviddias/Front-End-Checklist.git"
-},
-{
 "repo": "ccch1mneyyy/dsh-Go",
 "type": "agent",
 "dom": "Code",
 "desc": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
 "cmd": "git clone https://github.com/ccch1mneyyy/dsh-Go.git"
+},
+{
+"repo": "thedaviddias/Front-End-Checklist",
+"type": "agent",
+"dom": "Code",
+"desc": "🗂 The essential checklist for modern web development, for humans and AI agents",
+"cmd": "git clone https://github.com/thedaviddias/Front-End-Checklist.git"
 },
 {
 "repo": "bojieli/ai-agent-book",
@@ -1167,12 +1167,5 @@
 "dom": "Communication",
 "desc": "Desktop Companion for Hermes Agent",
 "cmd": "git clone https://github.com/fathah/hermes-desktop.git"
-},
-{
-"repo": "lsdefine/GenericAgent",
-"type": "agent",
-"dom": "Automation",
-"desc": "Self-evolving agent: grows skill tree from 3.3K-line seed, achieving full system control with 6x less token co",
-"cmd": "git clone https://github.com/lsdefine/GenericAgent.git"
 }
 ]
