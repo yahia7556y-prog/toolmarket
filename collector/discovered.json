@@ -213,15 +213,8 @@
 "repo": "kajisho5/ffmpeg-skill",
 "type": "tool",
 "dom": "Code",
-"desc": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for ",
+"desc": "Video editing for AI agents: say what should change, one call makes it with FFmpeg on your machine and checks ",
 "cmd": "git clone https://github.com/kajisho5/ffmpeg-skill.git"
-},
-{
-"repo": "microsoft/mcp-for-beginners",
-"type": "tool",
-"dom": "Security",
-"desc": "This open-source curriculum introduces the fundamentals of Model Context Protocol (MCP) through real-world, cr",
-"cmd": "git clone https://github.com/microsoft/mcp-for-beginners.git"
 },
 {
 "repo": "xpzouying/xiaohongshu-mcp",
@@ -229,6 +222,13 @@
 "dom": "General",
 "desc": "MCP for xiaohongshu.com",
 "cmd": "git clone https://github.com/xpzouying/xiaohongshu-mcp.git"
+},
+{
+"repo": "microsoft/mcp-for-beginners",
+"type": "tool",
+"dom": "Security",
+"desc": "This open-source curriculum introduces the fundamentals of Model Context Protocol (MCP) through real-world, cr",
+"cmd": "git clone https://github.com/microsoft/mcp-for-beginners.git"
 },
 {
 "repo": "MODSetter/SurfSense",
@@ -343,11 +343,11 @@
 "cmd": "git clone https://github.com/0xJacky/nginx-ui.git"
 },
 {
-"repo": "trailhq/Trail-Code",
+"repo": "gary23w/f-ck_data_brokers",
 "type": "tool",
-"dom": "Code",
-"desc": "One shared memory for every coding agent on your team. Claude Code, Cursor and Codex get a map of your code an",
-"cmd": "git clone https://github.com/trailhq/Trail-Code.git"
+"dom": "Data",
+"desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data bro",
+"cmd": "git clone https://github.com/gary23w/f-ck_data_brokers.git"
 },
 {
 "repo": "paperclipai/paperclip",
@@ -553,6 +553,13 @@
 "cmd": "git clone https://github.com/Jakeschincariol/day-trader-skill.git"
 },
 {
+"repo": "Leonxlnx/cinetic",
+"type": "skill",
+"dom": "Code",
+"desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
+"cmd": "git clone https://github.com/Leonxlnx/cinetic.git"
+},
+{
 "repo": "Jakeschincariol/replica-skill",
 "type": "skill",
 "dom": "Code",
@@ -565,13 +572,6 @@
 "dom": "Code",
 "desc": "71 Specialized Skills for Full-Stack Developers. Transform Claude Code into your expert pair programmer.",
 "cmd": "git clone https://github.com/Jeffallan/claude-skills.git"
-},
-{
-"repo": "Leonxlnx/cinetic",
-"type": "skill",
-"dom": "Code",
-"desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
-"cmd": "git clone https://github.com/Leonxlnx/cinetic.git"
 },
 {
 "repo": "tradermonty/claude-trading-skills",
@@ -773,7 +773,7 @@
 "repo": "sickn33/agentic-awesome-skills",
 "type": "skill",
 "dom": "Code",
-"desc": "3,946+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog dis",
+"desc": "3,967+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog dis",
 "cmd": "git clone https://github.com/sickn33/agentic-awesome-skills.git"
 },
 {
@@ -868,11 +868,11 @@
 "cmd": "git clone https://github.com/KKKKhazix/khazix-skills.git"
 },
 {
-"repo": "eclipse-theia/theia",
+"repo": "JuneYaooo/rea-video",
 "type": "skill",
-"dom": "Automation",
-"desc": "Eclipse Theia is an open-source platform for building custom IDEs and tools for browser and desktop. It includ",
-"cmd": "git clone https://github.com/eclipse-theia/theia.git"
+"dom": "Code",
+"desc": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in t",
+"cmd": "git clone https://github.com/JuneYaooo/rea-video.git"
 },
 {
 "repo": "NousResearch/hermes-agent",
@@ -952,18 +952,18 @@
 "cmd": "git clone https://github.com/siyuan-note/siyuan.git"
 },
 {
-"repo": "HKUDS/Vibe-Trading",
-"type": "agent",
-"dom": "General",
-"desc": "\"Vibe-Trading: Your Personal Trading Agent\"",
-"cmd": "git clone https://github.com/HKUDS/Vibe-Trading.git"
-},
-{
 "repo": "walidboulanouar/freefall",
 "type": "agent",
 "dom": "Design",
 "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works w",
 "cmd": "git clone https://github.com/walidboulanouar/freefall.git"
+},
+{
+"repo": "HKUDS/Vibe-Trading",
+"type": "agent",
+"dom": "General",
+"desc": "\"Vibe-Trading: Your Personal Trading Agent\"",
+"cmd": "git clone https://github.com/HKUDS/Vibe-Trading.git"
 },
 {
 "repo": "can1357/oh-my-pi",
@@ -1127,18 +1127,18 @@
 "cmd": "git clone https://github.com/browser-use/web-ui.git"
 },
 {
-"repo": "NanmiCoder/cc-haha",
-"type": "agent",
-"dom": "Code",
-"desc": "本地优先的跨平台 Claude Code / AI Agent 桌面工作台：多 Agent 协作、Git Worktree、代码 Diff、技能市场、多模型、Computer Use、桌面宠物；支持微信、飞书、钉钉及 H",
-"cmd": "git clone https://github.com/NanmiCoder/cc-haha.git"
-},
-{
 "repo": "genspark-ai/genoffice",
 "type": "agent",
 "dom": "Docs",
 "desc": "Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI age",
 "cmd": "git clone https://github.com/genspark-ai/genoffice.git"
+},
+{
+"repo": "NanmiCoder/cc-haha",
+"type": "agent",
+"dom": "Code",
+"desc": "本地优先的跨平台 Claude Code / AI Agent 桌面工作台：多 Agent 协作、Git Worktree、代码 Diff、技能市场、多模型、Computer Use、桌面宠物；支持微信、飞书、钉钉及 H",
+"cmd": "git clone https://github.com/NanmiCoder/cc-haha.git"
 },
 {
 "repo": "e2b-dev/E2B",
@@ -1148,18 +1148,18 @@
 "cmd": "git clone https://github.com/e2b-dev/E2B.git"
 },
 {
-"repo": "waooAI/waoowaoo",
-"type": "agent",
-"dom": "Automation",
-"desc": "首家工业级全流程 AI 影视生产平台。Industry-first professional AI Agent platform for controllable film & video production. Fro",
-"cmd": "git clone https://github.com/waooAI/waoowaoo.git"
-},
-{
 "repo": "CodebuffAI/freebuff",
 "type": "agent",
 "dom": "Automation",
 "desc": "Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deployment — plus Buff",
 "cmd": "git clone https://github.com/CodebuffAI/freebuff.git"
+},
+{
+"repo": "waooAI/waoowaoo",
+"type": "agent",
+"dom": "Automation",
+"desc": "首家工业级全流程 AI 影视生产平台。Industry-first professional AI Agent platform for controllable film & video production. Fro",
+"cmd": "git clone https://github.com/waooAI/waoowaoo.git"
 },
 {
 "repo": "fathah/hermes-desktop",
