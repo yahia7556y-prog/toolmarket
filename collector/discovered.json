@@ -140,18 +140,18 @@
 "cmd": "git clone https://github.com/activepieces/activepieces.git"
 },
 {
-"repo": "modelcontextprotocol/python-sdk",
-"type": "tool",
-"dom": "General",
-"desc": "The official Python SDK for Model Context Protocol servers and clients",
-"cmd": "git clone https://github.com/modelcontextprotocol/python-sdk.git"
-},
-{
 "repo": "zhouxiaoka/autoclip",
 "type": "agent",
 "dom": "Code",
 "desc": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接",
 "cmd": "git clone https://github.com/zhouxiaoka/autoclip.git"
+},
+{
+"repo": "modelcontextprotocol/python-sdk",
+"type": "tool",
+"dom": "General",
+"desc": "The official Python SDK for Model Context Protocol servers and clients",
+"cmd": "git clone https://github.com/modelcontextprotocol/python-sdk.git"
 },
 {
 "repo": "1Panel-dev/MaxKB",
@@ -336,18 +336,18 @@
 "cmd": "git clone https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills.git"
 },
 {
-"repo": "0xJacky/nginx-ui",
-"type": "tool",
-"dom": "Code",
-"desc": "Yet another WebUI for Nginx",
-"cmd": "git clone https://github.com/0xJacky/nginx-ui.git"
-},
-{
 "repo": "gary23w/f-ck_data_brokers",
 "type": "tool",
 "dom": "Data",
 "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data bro",
 "cmd": "git clone https://github.com/gary23w/f-ck_data_brokers.git"
+},
+{
+"repo": "0xJacky/nginx-ui",
+"type": "tool",
+"dom": "Code",
+"desc": "Yet another WebUI for Nginx",
+"cmd": "git clone https://github.com/0xJacky/nginx-ui.git"
 },
 {
 "repo": "paperclipai/paperclip",
@@ -539,6 +539,13 @@
 "cmd": "git clone https://github.com/doorlessai/stickman-video-director.git"
 },
 {
+"repo": "Leonxlnx/cinetic",
+"type": "skill",
+"dom": "Code",
+"desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
+"cmd": "git clone https://github.com/Leonxlnx/cinetic.git"
+},
+{
 "repo": "SnailSploit/Claude-Red",
 "type": "skill",
 "dom": "Security",
@@ -551,13 +558,6 @@
 "dom": "General",
 "desc": "11 Claude skills for day trading: scan thousands of charts, track breaking news, time every entry and exit, an",
 "cmd": "git clone https://github.com/Jakeschincariol/day-trader-skill.git"
-},
-{
-"repo": "Leonxlnx/cinetic",
-"type": "skill",
-"dom": "Code",
-"desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
-"cmd": "git clone https://github.com/Leonxlnx/cinetic.git"
 },
 {
 "repo": "Jakeschincariol/replica-skill",
@@ -623,18 +623,18 @@
 "cmd": "git clone https://github.com/arjun988/blender-skills.git"
 },
 {
-"repo": "WenyuChiou/awesome-agentic-ai-zh",
-"type": "skill",
-"dom": "Code",
-"desc": "A trilingual (繁中 / English / 简中) learning roadmap for agentic AI: from LLM basics to multi-agent systems, with",
-"cmd": "git clone https://github.com/WenyuChiou/awesome-agentic-ai-zh.git"
-},
-{
 "repo": "backnotprop/pstack",
 "type": "skill",
 "dom": "Code",
 "desc": "Use pstack with claude, codex, pi, antigravity - Skills and principles for rigorous AI-assisted engineering",
 "cmd": "git clone https://github.com/backnotprop/pstack.git"
+},
+{
+"repo": "WenyuChiou/awesome-agentic-ai-zh",
+"type": "skill",
+"dom": "Code",
+"desc": "A trilingual (繁中 / English / 简中) learning roadmap for agentic AI: from LLM basics to multi-agent systems, with",
+"cmd": "git clone https://github.com/WenyuChiou/awesome-agentic-ai-zh.git"
 },
 {
 "repo": "alchaincyf/huashu-art-motion",
@@ -674,7 +674,7 @@
 {
 "repo": "morluto/rea",
 "type": "skill",
-"dom": "Security",
+"dom": "Code",
 "desc": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Disc",
 "cmd": "git clone https://github.com/morluto/rea.git"
 },
@@ -773,7 +773,7 @@
 "repo": "sickn33/agentic-awesome-skills",
 "type": "skill",
 "dom": "Code",
-"desc": "3,967+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog dis",
+"desc": "3,978+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog dis",
 "cmd": "git clone https://github.com/sickn33/agentic-awesome-skills.git"
 },
 {
@@ -903,18 +903,18 @@
 "cmd": "git clone https://github.com/shareAI-lab/learn-claude-code.git"
 },
 {
-"repo": "ZhuLinsen/daily_stock_analysis",
-"type": "agent",
-"dom": "Data",
-"desc": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-s",
-"cmd": "git clone https://github.com/ZhuLinsen/daily_stock_analysis.git"
-},
-{
 "repo": "ccch1mneyyy/dsh-Go",
 "type": "agent",
 "dom": "Code",
 "desc": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
 "cmd": "git clone https://github.com/ccch1mneyyy/dsh-Go.git"
+},
+{
+"repo": "ZhuLinsen/daily_stock_analysis",
+"type": "agent",
+"dom": "Data",
+"desc": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-s",
+"cmd": "git clone https://github.com/ZhuLinsen/daily_stock_analysis.git"
 },
 {
 "repo": "thedaviddias/Front-End-Checklist",
