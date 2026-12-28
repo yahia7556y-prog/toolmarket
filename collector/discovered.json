@@ -98,6 +98,13 @@
 "cmd": "git clone https://github.com/github/github-mcp-server.git"
 },
 {
+"repo": "feder-cr/Jobs_Applier_AI_Agent",
+"type": "agent",
+"dom": "Automation",
+"desc": "AIHawk: AI job application bot. Finds jobs that match your resume and fills in the applications. You read each",
+"cmd": "git clone https://github.com/feder-cr/Jobs_Applier_AI_Agent.git"
+},
+{
 "repo": "oraios/serena",
 "type": "tool",
 "dom": "Code",
@@ -238,18 +245,18 @@
 "cmd": "git clone https://github.com/MODSetter/SurfSense.git"
 },
 {
-"repo": "triggerdotdev/trigger.dev",
-"type": "tool",
-"dom": "Automation",
-"desc": "Trigger.dev – build and deploy durable AI agents and workflows",
-"cmd": "git clone https://github.com/triggerdotdev/trigger.dev.git"
-},
-{
 "repo": "0x4m4/hexstrike-ai",
 "type": "tool",
 "dom": "Security",
 "desc": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomousl",
 "cmd": "git clone https://github.com/0x4m4/hexstrike-ai.git"
+},
+{
+"repo": "triggerdotdev/trigger.dev",
+"type": "tool",
+"dom": "Automation",
+"desc": "Trigger.dev – build and deploy durable AI agents and workflows",
+"cmd": "git clone https://github.com/triggerdotdev/trigger.dev.git"
 },
 {
 "repo": "liketrek/TREK",
@@ -329,13 +336,6 @@
 "cmd": "git clone https://github.com/ccfos/nightingale.git"
 },
 {
-"repo": "Ryze-AI-Adgent/open-seo-mcp-claude-skills",
-"type": "skill",
-"dom": "Data",
-"desc": "Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP ",
-"cmd": "git clone https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills.git"
-},
-{
 "repo": "gary23w/f-ck_data_brokers",
 "type": "tool",
 "dom": "Data",
@@ -343,11 +343,11 @@
 "cmd": "git clone https://github.com/gary23w/f-ck_data_brokers.git"
 },
 {
-"repo": "0xJacky/nginx-ui",
-"type": "tool",
-"dom": "Code",
-"desc": "Yet another WebUI for Nginx",
-"cmd": "git clone https://github.com/0xJacky/nginx-ui.git"
+"repo": "Ryze-AI-Adgent/open-seo-mcp-claude-skills",
+"type": "skill",
+"dom": "Data",
+"desc": "Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP ",
+"cmd": "git clone https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills.git"
 },
 {
 "repo": "paperclipai/paperclip",
@@ -525,13 +525,6 @@
 "cmd": "git clone https://github.com/Orchestra-Research/AI-Research-SKILLs.git"
 },
 {
-"repo": "NevaMind-AI/memU",
-"type": "skill",
-"dom": "General",
-"desc": "Personal memory across agents",
-"cmd": "git clone https://github.com/NevaMind-AI/memU.git"
-},
-{
 "repo": "doorlessai/stickman-video-director",
 "type": "skill",
 "dom": "Automation",
@@ -544,6 +537,13 @@
 "dom": "Code",
 "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
 "cmd": "git clone https://github.com/Leonxlnx/cinetic.git"
+},
+{
+"repo": "NevaMind-AI/memU",
+"type": "skill",
+"dom": "General",
+"desc": "Personal memory across agents",
+"cmd": "git clone https://github.com/NevaMind-AI/memU.git"
 },
 {
 "repo": "SnailSploit/Claude-Red",
@@ -609,18 +609,18 @@
 "cmd": "git clone https://github.com/kaankiziltug/logo-design-skill.git"
 },
 {
-"repo": "zenstory-ai/oh-story",
-"type": "skill",
-"dom": "Code",
-"desc": "网文写作 Agent 技能包：扫榜、拆文、大纲细纲、长短篇连载、伏笔追踪、去AI味与封面生成，适配 Claude Code / Codex 等 ｜ Agent skills for writing web novels",
-"cmd": "git clone https://github.com/zenstory-ai/oh-story.git"
-},
-{
 "repo": "arjun988/blender-skills",
 "type": "skill",
 "dom": "Code",
 "desc": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blo",
 "cmd": "git clone https://github.com/arjun988/blender-skills.git"
+},
+{
+"repo": "zenstory-ai/oh-story",
+"type": "skill",
+"dom": "Code",
+"desc": "网文写作 Agent 技能包：扫榜、拆文、大纲细纲、长短篇连载、伏笔追踪、去AI味与封面生成，适配 Claude Code / Codex 等 ｜ Agent skills for writing web novels",
+"cmd": "git clone https://github.com/zenstory-ai/oh-story.git"
 },
 {
 "repo": "backnotprop/pstack",
@@ -658,18 +658,18 @@
 "cmd": "git clone https://github.com/deanpeters/Product-Manager-Skills.git"
 },
 {
+"repo": "sergebulaev/linkedin-skills",
+"type": "skill",
+"dom": "Automation",
+"desc": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft co",
+"cmd": "git clone https://github.com/sergebulaev/linkedin-skills.git"
+},
+{
 "repo": "xingkongliang/skills-manager",
 "type": "skill",
 "dom": "Code",
 "desc": "A lightweight desktop app to manage, sync, and organize AI agent skills across 50+ coding tools — Claude Code,",
 "cmd": "git clone https://github.com/xingkongliang/skills-manager.git"
-},
-{
-"repo": "EL4CTEO/blender-skills",
-"type": "skill",
-"dom": "Code",
-"desc": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: mod",
-"cmd": "git clone https://github.com/EL4CTEO/blender-skills.git"
 },
 {
 "repo": "morluto/rea",
@@ -773,7 +773,7 @@
 "repo": "sickn33/agentic-awesome-skills",
 "type": "skill",
 "dom": "Code",
-"desc": "3,978+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog dis",
+"desc": "4,009+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog dis",
 "cmd": "git clone https://github.com/sickn33/agentic-awesome-skills.git"
 },
 {
@@ -896,18 +896,18 @@
 "cmd": "git clone https://github.com/hugohe3/ppt-master.git"
 },
 {
-"repo": "shareAI-lab/learn-claude-code",
-"type": "agent",
-"dom": "Code",
-"desc": "Bash is all you need -  A nano claude code–like 「agent harness」, built from 0 to 1",
-"cmd": "git clone https://github.com/shareAI-lab/learn-claude-code.git"
-},
-{
 "repo": "ccch1mneyyy/dsh-Go",
 "type": "agent",
 "dom": "Code",
 "desc": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
 "cmd": "git clone https://github.com/ccch1mneyyy/dsh-Go.git"
+},
+{
+"repo": "shareAI-lab/learn-claude-code",
+"type": "agent",
+"dom": "Code",
+"desc": "Bash is all you need -  A nano claude code–like 「agent harness」, built from 0 to 1",
+"cmd": "git clone https://github.com/shareAI-lab/learn-claude-code.git"
 },
 {
 "repo": "ZhuLinsen/daily_stock_analysis",
@@ -1020,13 +1020,6 @@
 "dom": "Automation",
 "desc": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ buil",
 "cmd": "git clone https://github.com/jackwener/OpenCLI.git"
-},
-{
-"repo": "feder-cr/Jobs_Applier_AI_Agent",
-"type": "agent",
-"dom": "Automation",
-"desc": "AIHawk: AI job application bot, automated job search, job hunting, auto-apply to resume-matching jobs while yo",
-"cmd": "git clone https://github.com/feder-cr/Jobs_Applier_AI_Agent.git"
 },
 {
 "repo": "op7418/guizang-ppt-skill",
