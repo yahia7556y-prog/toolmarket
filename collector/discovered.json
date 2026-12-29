@@ -308,6 +308,13 @@
 "cmd": "git clone https://github.com/OpenByteInc/QuantDinger.git"
 },
 {
+"repo": "gary23w/f-ck_data_brokers",
+"type": "tool",
+"dom": "Data",
+"desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data bro",
+"cmd": "git clone https://github.com/gary23w/f-ck_data_brokers.git"
+},
+{
 "repo": "modelcontextprotocol/typescript-sdk",
 "type": "tool",
 "dom": "General",
@@ -334,13 +341,6 @@
 "dom": "Data",
 "desc": "Open-source, self-hosted alerting for metrics, logs, and databases. Includes a built-in AI agent and MCP serve",
 "cmd": "git clone https://github.com/ccfos/nightingale.git"
-},
-{
-"repo": "gary23w/f-ck_data_brokers",
-"type": "tool",
-"dom": "Data",
-"desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data bro",
-"cmd": "git clone https://github.com/gary23w/f-ck_data_brokers.git"
 },
 {
 "repo": "Ryze-AI-Adgent/open-seo-mcp-claude-skills",
@@ -525,18 +525,18 @@
 "cmd": "git clone https://github.com/Orchestra-Research/AI-Research-SKILLs.git"
 },
 {
-"repo": "doorlessai/stickman-video-director",
-"type": "skill",
-"dom": "Automation",
-"desc": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube",
-"cmd": "git clone https://github.com/doorlessai/stickman-video-director.git"
-},
-{
 "repo": "Leonxlnx/cinetic",
 "type": "skill",
 "dom": "Code",
 "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
 "cmd": "git clone https://github.com/Leonxlnx/cinetic.git"
+},
+{
+"repo": "doorlessai/stickman-video-director",
+"type": "skill",
+"dom": "Automation",
+"desc": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube",
+"cmd": "git clone https://github.com/doorlessai/stickman-video-director.git"
 },
 {
 "repo": "NevaMind-AI/memU",
@@ -546,18 +546,18 @@
 "cmd": "git clone https://github.com/NevaMind-AI/memU.git"
 },
 {
-"repo": "SnailSploit/Claude-Red",
-"type": "skill",
-"dom": "Security",
-"desc": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill",
-"cmd": "git clone https://github.com/SnailSploit/Claude-Red.git"
-},
-{
 "repo": "Jakeschincariol/day-trader-skill",
 "type": "skill",
 "dom": "General",
 "desc": "11 Claude skills for day trading: scan thousands of charts, track breaking news, time every entry and exit, an",
 "cmd": "git clone https://github.com/Jakeschincariol/day-trader-skill.git"
+},
+{
+"repo": "SnailSploit/Claude-Red",
+"type": "skill",
+"dom": "Security",
+"desc": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill",
+"cmd": "git clone https://github.com/SnailSploit/Claude-Red.git"
 },
 {
 "repo": "Jakeschincariol/replica-skill",
@@ -637,6 +637,13 @@
 "cmd": "git clone https://github.com/WenyuChiou/awesome-agentic-ai-zh.git"
 },
 {
+"repo": "sergebulaev/linkedin-skills",
+"type": "skill",
+"dom": "Automation",
+"desc": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft co",
+"cmd": "git clone https://github.com/sergebulaev/linkedin-skills.git"
+},
+{
 "repo": "alchaincyf/huashu-art-motion",
 "type": "skill",
 "dom": "Code",
@@ -656,13 +663,6 @@
 "dom": "Code",
 "desc": "Product Management skills framework built on battle-tested methods for Claude Code, Cowork, Codex, and AI agen",
 "cmd": "git clone https://github.com/deanpeters/Product-Manager-Skills.git"
-},
-{
-"repo": "sergebulaev/linkedin-skills",
-"type": "skill",
-"dom": "Automation",
-"desc": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft co",
-"cmd": "git clone https://github.com/sergebulaev/linkedin-skills.git"
 },
 {
 "repo": "xingkongliang/skills-manager",
@@ -773,7 +773,7 @@
 "repo": "sickn33/agentic-awesome-skills",
 "type": "skill",
 "dom": "Code",
-"desc": "4,009+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog dis",
+"desc": "4,028+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog dis",
 "cmd": "git clone https://github.com/sickn33/agentic-awesome-skills.git"
 },
 {
@@ -812,18 +812,18 @@
 "cmd": "git clone https://github.com/davila7/claude-code-templates.git"
 },
 {
-"repo": "topoteretes/cognee",
-"type": "skill",
-"dom": "Data",
-"desc": "Cognee: AI Memory for Agents",
-"cmd": "git clone https://github.com/topoteretes/cognee.git"
-},
-{
 "repo": "lemomo-ai/lemo-opuscar",
 "type": "skill",
 "dom": "Code",
 "desc": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style pr",
 "cmd": "git clone https://github.com/lemomo-ai/lemo-opuscar.git"
+},
+{
+"repo": "topoteretes/cognee",
+"type": "skill",
+"dom": "Data",
+"desc": "Cognee: AI Memory for Agents",
+"cmd": "git clone https://github.com/topoteretes/cognee.git"
 },
 {
 "repo": "googleworkspace/cli",
