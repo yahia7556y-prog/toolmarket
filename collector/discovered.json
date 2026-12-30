@@ -49,18 +49,18 @@
 "cmd": "git clone https://github.com/upstash/context7.git"
 },
 {
-"repo": "sansan0/TrendRadar",
-"type": "tool",
-"dom": "Data",
-"desc": "⭐AI-driven public opinion & trend monitor with multi-platform aggregation, RSS, web search, MCP & smart alerts",
-"cmd": "git clone https://github.com/sansan0/TrendRadar.git"
-},
-{
 "repo": "ChromeDevTools/chrome-devtools-mcp",
 "type": "tool",
 "dom": "Automation",
 "desc": "Chrome DevTools for coding agents",
 "cmd": "git clone https://github.com/ChromeDevTools/chrome-devtools-mcp.git"
+},
+{
+"repo": "sansan0/TrendRadar",
+"type": "tool",
+"dom": "Data",
+"desc": "⭐AI-driven public opinion & trend monitor with multi-platform aggregation, RSS, web search, MCP & smart alerts",
+"cmd": "git clone https://github.com/sansan0/TrendRadar.git"
 },
 {
 "repo": "DeusData/codebase-memory-mcp",
@@ -112,18 +112,18 @@
 "cmd": "git clone https://github.com/oraios/serena.git"
 },
 {
-"repo": "assafelovic/gpt-researcher",
-"type": "tool",
-"dom": "Data",
-"desc": "An autonomous agent that conducts deep research on any data using any LLM providers",
-"cmd": "git clone https://github.com/assafelovic/gpt-researcher.git"
-},
-{
 "repo": "yikart/AiToEarn",
 "type": "skill",
 "dom": "Code",
 "desc": "Let's use AI to Earn!",
 "cmd": "git clone https://github.com/yikart/AiToEarn.git"
+},
+{
+"repo": "assafelovic/gpt-researcher",
+"type": "tool",
+"dom": "Data",
+"desc": "An autonomous agent that conducts deep research on any data using any LLM providers",
+"cmd": "git clone https://github.com/assafelovic/gpt-researcher.git"
 },
 {
 "repo": "xerj-org/xerj",
@@ -518,13 +518,6 @@
 "cmd": "git clone https://github.com/nidhinjs/prompt-master.git"
 },
 {
-"repo": "Orchestra-Research/AI-Research-SKILLs",
-"type": "skill",
-"dom": "Code",
-"desc": "Comprehensive open-source library of AI research and engineering skills for any AI model. Package the skills a",
-"cmd": "git clone https://github.com/Orchestra-Research/AI-Research-SKILLs.git"
-},
-{
 "repo": "Leonxlnx/cinetic",
 "type": "skill",
 "dom": "Code",
@@ -537,6 +530,13 @@
 "dom": "Automation",
 "desc": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube",
 "cmd": "git clone https://github.com/doorlessai/stickman-video-director.git"
+},
+{
+"repo": "Orchestra-Research/AI-Research-SKILLs",
+"type": "skill",
+"dom": "Code",
+"desc": "Comprehensive open-source library of AI research and engineering skills for any AI model. Package the skills a",
+"cmd": "git clone https://github.com/Orchestra-Research/AI-Research-SKILLs.git"
 },
 {
 "repo": "NevaMind-AI/memU",
@@ -616,13 +616,6 @@
 "cmd": "git clone https://github.com/arjun988/blender-skills.git"
 },
 {
-"repo": "zenstory-ai/oh-story",
-"type": "skill",
-"dom": "Code",
-"desc": "网文写作 Agent 技能包：扫榜、拆文、大纲细纲、长短篇连载、伏笔追踪、去AI味与封面生成，适配 Claude Code / Codex 等 ｜ Agent skills for writing web novels",
-"cmd": "git clone https://github.com/zenstory-ai/oh-story.git"
-},
-{
 "repo": "backnotprop/pstack",
 "type": "skill",
 "dom": "Code",
@@ -630,11 +623,11 @@
 "cmd": "git clone https://github.com/backnotprop/pstack.git"
 },
 {
-"repo": "WenyuChiou/awesome-agentic-ai-zh",
+"repo": "zenstory-ai/oh-story",
 "type": "skill",
 "dom": "Code",
-"desc": "A trilingual (繁中 / English / 简中) learning roadmap for agentic AI: from LLM basics to multi-agent systems, with",
-"cmd": "git clone https://github.com/WenyuChiou/awesome-agentic-ai-zh.git"
+"desc": "网文写作 Agent 技能包：扫榜、拆文、大纲细纲、长短篇连载、伏笔追踪、去AI味与封面生成，适配 Claude Code / Codex 等 ｜ Agent skills for writing web novels",
+"cmd": "git clone https://github.com/zenstory-ai/oh-story.git"
 },
 {
 "repo": "sergebulaev/linkedin-skills",
@@ -642,6 +635,13 @@
 "dom": "Automation",
 "desc": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft co",
 "cmd": "git clone https://github.com/sergebulaev/linkedin-skills.git"
+},
+{
+"repo": "WenyuChiou/awesome-agentic-ai-zh",
+"type": "skill",
+"dom": "Code",
+"desc": "A trilingual (繁中 / English / 简中) learning roadmap for agentic AI: from LLM basics to multi-agent systems, with",
+"cmd": "git clone https://github.com/WenyuChiou/awesome-agentic-ai-zh.git"
 },
 {
 "repo": "alchaincyf/huashu-art-motion",
@@ -665,11 +665,11 @@
 "cmd": "git clone https://github.com/deanpeters/Product-Manager-Skills.git"
 },
 {
-"repo": "xingkongliang/skills-manager",
+"repo": "EL4CTEO/blender-skills",
 "type": "skill",
 "dom": "Code",
-"desc": "A lightweight desktop app to manage, sync, and organize AI agent skills across 50+ coding tools — Claude Code,",
-"cmd": "git clone https://github.com/xingkongliang/skills-manager.git"
+"desc": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: mod",
+"cmd": "git clone https://github.com/EL4CTEO/blender-skills.git"
 },
 {
 "repo": "morluto/rea",
@@ -773,7 +773,7 @@
 "repo": "sickn33/agentic-awesome-skills",
 "type": "skill",
 "dom": "Code",
-"desc": "4,028+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog dis",
+"desc": "4,039+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog dis",
 "cmd": "git clone https://github.com/sickn33/agentic-awesome-skills.git"
 },
 {
