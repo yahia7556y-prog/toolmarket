@@ -49,18 +49,18 @@
 "cmd": "git clone https://github.com/upstash/context7.git"
 },
 {
-"repo": "ChromeDevTools/chrome-devtools-mcp",
-"type": "tool",
-"dom": "Automation",
-"desc": "Chrome DevTools for coding agents",
-"cmd": "git clone https://github.com/ChromeDevTools/chrome-devtools-mcp.git"
-},
-{
 "repo": "sansan0/TrendRadar",
 "type": "tool",
 "dom": "Data",
 "desc": "⭐AI-driven public opinion & trend monitor with multi-platform aggregation, RSS, web search, MCP & smart alerts",
 "cmd": "git clone https://github.com/sansan0/TrendRadar.git"
+},
+{
+"repo": "ChromeDevTools/chrome-devtools-mcp",
+"type": "tool",
+"dom": "Automation",
+"desc": "Chrome DevTools for coding agents",
+"cmd": "git clone https://github.com/ChromeDevTools/chrome-devtools-mcp.git"
 },
 {
 "repo": "DeusData/codebase-memory-mcp",
@@ -189,18 +189,18 @@
 "cmd": "git clone https://github.com/Evil0ctal/Douyin_TikTok_Download_API.git"
 },
 {
-"repo": "modelscope/FunASR",
-"type": "tool",
-"dom": "General",
-"desc": "Open-source speech recognition toolkit for training, inference, streaming ASR, VAD, punctuation, speaker diari",
-"cmd": "git clone https://github.com/modelscope/FunASR.git"
-},
-{
 "repo": "wanshuiyin/Auto-claude-code-research-in-sleep",
 "type": "tool",
 "dom": "Automation",
 "desc": "ARIS ⚔️ (Auto-Research-In-Sleep) — Lightweight Markdown-only skills for autonomous ML research: cross-model re",
 "cmd": "git clone https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep.git"
+},
+{
+"repo": "modelscope/FunASR",
+"type": "tool",
+"dom": "General",
+"desc": "Open-source speech recognition toolkit for training, inference, streaming ASR, VAD, punctuation, speaker diari",
+"cmd": "git clone https://github.com/modelscope/FunASR.git"
 },
 {
 "repo": "rocketride-org/rocketride-server",
@@ -210,18 +210,18 @@
 "cmd": "git clone https://github.com/rocketride-org/rocketride-server.git"
 },
 {
-"repo": "nukeop/nuclear",
-"type": "tool",
-"dom": "General",
-"desc": "Streaming music player that finds free music for you",
-"cmd": "git clone https://github.com/nukeop/nuclear.git"
-},
-{
 "repo": "kajisho5/ffmpeg-skill",
 "type": "tool",
 "dom": "Code",
 "desc": "Video editing for AI agents: say what should change, one call makes it with FFmpeg on your machine and checks ",
 "cmd": "git clone https://github.com/kajisho5/ffmpeg-skill.git"
+},
+{
+"repo": "nukeop/nuclear",
+"type": "tool",
+"dom": "General",
+"desc": "Streaming music player that finds free music for you",
+"cmd": "git clone https://github.com/nukeop/nuclear.git"
 },
 {
 "repo": "xpzouying/xiaohongshu-mcp",
@@ -602,18 +602,18 @@
 "cmd": "git clone https://github.com/ScrapeCreators/social-media-research-skills.git"
 },
 {
-"repo": "kaankiziltug/logo-design-skill",
-"type": "skill",
-"dom": "Code",
-"desc": "A comprehensive logo-design skill for Claude, Gemini CLI, Codex and other AI agents: principles, process, SVG ",
-"cmd": "git clone https://github.com/kaankiziltug/logo-design-skill.git"
-},
-{
 "repo": "arjun988/blender-skills",
 "type": "skill",
 "dom": "Code",
 "desc": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blo",
 "cmd": "git clone https://github.com/arjun988/blender-skills.git"
+},
+{
+"repo": "kaankiziltug/logo-design-skill",
+"type": "skill",
+"dom": "Code",
+"desc": "A comprehensive logo-design skill for Claude, Gemini CLI, Codex and other AI agents: principles, process, SVG ",
+"cmd": "git clone https://github.com/kaankiziltug/logo-design-skill.git"
 },
 {
 "repo": "backnotprop/pstack",
@@ -658,18 +658,18 @@
 "cmd": "git clone https://github.com/gosom/google-maps-scraper.git"
 },
 {
-"repo": "deanpeters/Product-Manager-Skills",
-"type": "skill",
-"dom": "Code",
-"desc": "Product Management skills framework built on battle-tested methods for Claude Code, Cowork, Codex, and AI agen",
-"cmd": "git clone https://github.com/deanpeters/Product-Manager-Skills.git"
-},
-{
 "repo": "EL4CTEO/blender-skills",
 "type": "skill",
 "dom": "Code",
 "desc": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: mod",
 "cmd": "git clone https://github.com/EL4CTEO/blender-skills.git"
+},
+{
+"repo": "deanpeters/Product-Manager-Skills",
+"type": "skill",
+"dom": "Code",
+"desc": "Product Management skills framework built on battle-tested methods for Claude Code, Cowork, Codex, and AI agen",
+"cmd": "git clone https://github.com/deanpeters/Product-Manager-Skills.git"
 },
 {
 "repo": "morluto/rea",
@@ -773,7 +773,7 @@
 "repo": "sickn33/agentic-awesome-skills",
 "type": "skill",
 "dom": "Code",
-"desc": "4,039+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog dis",
+"desc": "4,077+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog dis",
 "cmd": "git clone https://github.com/sickn33/agentic-awesome-skills.git"
 },
 {
@@ -945,18 +945,18 @@
 "cmd": "git clone https://github.com/zhayujie/CowAgent.git"
 },
 {
-"repo": "siyuan-note/siyuan",
-"type": "agent",
-"dom": "General",
-"desc": "An open-source, privacy-first, self-hosted knowledge workspace where humans and AI agents work together 开源、隐私优",
-"cmd": "git clone https://github.com/siyuan-note/siyuan.git"
-},
-{
 "repo": "walidboulanouar/freefall",
 "type": "agent",
 "dom": "Design",
 "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works w",
 "cmd": "git clone https://github.com/walidboulanouar/freefall.git"
+},
+{
+"repo": "siyuan-note/siyuan",
+"type": "agent",
+"dom": "General",
+"desc": "An open-source, privacy-first, self-hosted knowledge workspace where humans and AI agents work together 开源、隐私优",
+"cmd": "git clone https://github.com/siyuan-note/siyuan.git"
 },
 {
 "repo": "HKUDS/Vibe-Trading",
