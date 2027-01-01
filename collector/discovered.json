@@ -91,6 +91,13 @@
 "cmd": "git clone https://github.com/DayuanJiang/next-ai-draw-io.git"
 },
 {
+"repo": "babysor/UniversalThroat",
+"type": "tool",
+"dom": "Automation",
+"desc": "A voice you can play — real-time 3D physical vocal tract in Rust & WASM.",
+"cmd": "git clone https://github.com/babysor/UniversalThroat.git"
+},
+{
 "repo": "github/github-mcp-server",
 "type": "tool",
 "dom": "Code",
@@ -203,18 +210,18 @@
 "cmd": "git clone https://github.com/modelscope/FunASR.git"
 },
 {
-"repo": "rocketride-org/rocketride-server",
-"type": "tool",
-"dom": "Docs",
-"desc": "RocketRide is an open source AI meta-harness with the only enterprise-grade runtime built on C++. Build, test ",
-"cmd": "git clone https://github.com/rocketride-org/rocketride-server.git"
-},
-{
 "repo": "kajisho5/ffmpeg-skill",
 "type": "tool",
 "dom": "Code",
 "desc": "Video editing for AI agents: say what should change, one call makes it with FFmpeg on your machine and checks ",
 "cmd": "git clone https://github.com/kajisho5/ffmpeg-skill.git"
+},
+{
+"repo": "rocketride-org/rocketride-server",
+"type": "tool",
+"dom": "Docs",
+"desc": "RocketRide is an open source AI meta-harness with the only enterprise-grade runtime built on C++. Build, test ",
+"cmd": "git clone https://github.com/rocketride-org/rocketride-server.git"
 },
 {
 "repo": "nukeop/nuclear",
@@ -297,15 +304,8 @@
 "repo": "tonhowtf/omniget",
 "type": "tool",
 "dom": "Automation",
-"desc": "The original OmniGet. Free downloader for YouTube, music and the courses you bought (Hotmart, Udemy, Kiwify), ",
+"desc": "Free, open-source video downloader, download manager and yt-dlp GUI for Windows, macOS and Linux: YouTube, Ins",
 "cmd": "git clone https://github.com/tonhowtf/omniget.git"
-},
-{
-"repo": "OpenByteInc/QuantDinger",
-"type": "tool",
-"dom": "Data",
-"desc": "The most complete open-source, self-hosted Agentic Trading OS—AI research, Python strategies, factor discovery",
-"cmd": "git clone https://github.com/OpenByteInc/QuantDinger.git"
 },
 {
 "repo": "gary23w/f-ck_data_brokers",
@@ -313,6 +313,13 @@
 "dom": "Data",
 "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data bro",
 "cmd": "git clone https://github.com/gary23w/f-ck_data_brokers.git"
+},
+{
+"repo": "OpenByteInc/QuantDinger",
+"type": "tool",
+"dom": "Data",
+"desc": "The most complete open-source, self-hosted Agentic Trading OS—AI research, Python strategies, factor discovery",
+"cmd": "git clone https://github.com/OpenByteInc/QuantDinger.git"
 },
 {
 "repo": "modelcontextprotocol/typescript-sdk",
@@ -341,13 +348,6 @@
 "dom": "Data",
 "desc": "Open-source, self-hosted alerting for metrics, logs, and databases. Includes a built-in AI agent and MCP serve",
 "cmd": "git clone https://github.com/ccfos/nightingale.git"
-},
-{
-"repo": "Ryze-AI-Adgent/open-seo-mcp-claude-skills",
-"type": "skill",
-"dom": "Data",
-"desc": "Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP ",
-"cmd": "git clone https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills.git"
 },
 {
 "repo": "paperclipai/paperclip",
@@ -541,8 +541,8 @@
 {
 "repo": "NevaMind-AI/memU",
 "type": "skill",
-"dom": "General",
-"desc": "Personal memory across agents",
+"dom": "Code",
+"desc": "Open-source personal memory for AI agents. One long-term memory shared by Claude Code, Codex, Cursor, OpenClaw",
 "cmd": "git clone https://github.com/NevaMind-AI/memU.git"
 },
 {
@@ -565,6 +565,13 @@
 "dom": "Code",
 "desc": "Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what",
 "cmd": "git clone https://github.com/Jakeschincariol/replica-skill.git"
+},
+{
+"repo": "Ryze-AI-Adgent/open-seo-mcp-claude-skills",
+"type": "skill",
+"dom": "Data",
+"desc": "Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP ",
+"cmd": "git clone https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills.git"
 },
 {
 "repo": "Jeffallan/claude-skills",
@@ -595,18 +602,18 @@
 "cmd": "git clone https://github.com/anbeime/skill.git"
 },
 {
-"repo": "ScrapeCreators/social-media-research-skills",
-"type": "skill",
-"dom": "Data",
-"desc": "AI agent skills for social media research. Outlier posts, comment mining, competitor teardowns, ad libraries &",
-"cmd": "git clone https://github.com/ScrapeCreators/social-media-research-skills.git"
-},
-{
 "repo": "arjun988/blender-skills",
 "type": "skill",
 "dom": "Code",
 "desc": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blo",
 "cmd": "git clone https://github.com/arjun988/blender-skills.git"
+},
+{
+"repo": "backnotprop/pstack",
+"type": "skill",
+"dom": "Code",
+"desc": "Use pstack with claude, codex, pi, antigravity - Skills and principles for rigorous AI-assisted engineering",
+"cmd": "git clone https://github.com/backnotprop/pstack.git"
 },
 {
 "repo": "kaankiziltug/logo-design-skill",
@@ -616,11 +623,11 @@
 "cmd": "git clone https://github.com/kaankiziltug/logo-design-skill.git"
 },
 {
-"repo": "backnotprop/pstack",
+"repo": "ScrapeCreators/social-media-research-skills",
 "type": "skill",
-"dom": "Code",
-"desc": "Use pstack with claude, codex, pi, antigravity - Skills and principles for rigorous AI-assisted engineering",
-"cmd": "git clone https://github.com/backnotprop/pstack.git"
+"dom": "Data",
+"desc": "AI agent skills for social media research. Outlier posts, comment mining, competitor teardowns, ad libraries &",
+"cmd": "git clone https://github.com/ScrapeCreators/social-media-research-skills.git"
 },
 {
 "repo": "zenstory-ai/oh-story",
@@ -661,7 +668,7 @@
 "repo": "EL4CTEO/blender-skills",
 "type": "skill",
 "dom": "Code",
-"desc": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: mod",
+"desc": "Professional Blender 5.3 skills for AI agents",
 "cmd": "git clone https://github.com/EL4CTEO/blender-skills.git"
 },
 {
@@ -889,18 +896,18 @@
 "cmd": "git clone https://github.com/Panniantong/Agent-Reach.git"
 },
 {
-"repo": "hugohe3/ppt-master",
-"type": "agent",
-"dom": "Data",
-"desc": "AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations",
-"cmd": "git clone https://github.com/hugohe3/ppt-master.git"
-},
-{
 "repo": "ccch1mneyyy/dsh-Go",
 "type": "agent",
 "dom": "Code",
 "desc": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
 "cmd": "git clone https://github.com/ccch1mneyyy/dsh-Go.git"
+},
+{
+"repo": "hugohe3/ppt-master",
+"type": "agent",
+"dom": "Data",
+"desc": "AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations",
+"cmd": "git clone https://github.com/hugohe3/ppt-master.git"
 },
 {
 "repo": "shareAI-lab/learn-claude-code",
