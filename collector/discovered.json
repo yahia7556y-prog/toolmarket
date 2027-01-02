@@ -7,6 +7,13 @@
 "cmd": "git clone https://github.com/n8n-io/n8n.git"
 },
 {
+"repo": "tt-a1i/archify",
+"type": "skill",
+"dom": "Code",
+"desc": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architectur",
+"cmd": "git clone https://github.com/tt-a1i/archify.git"
+},
+{
 "repo": "D4Vinci/Scrapling",
 "type": "tool",
 "dom": "Data",
@@ -91,11 +98,11 @@
 "cmd": "git clone https://github.com/DayuanJiang/next-ai-draw-io.git"
 },
 {
-"repo": "babysor/UniversalThroat",
+"repo": "babysor/UniThroat",
 "type": "tool",
 "dom": "Automation",
-"desc": "A voice you can play — real-time 3D physical vocal tract in Rust & WASM.",
-"cmd": "git clone https://github.com/babysor/UniversalThroat.git"
+"desc": "Clone a pet's voice from .7s audio. Generate real-time voice for any human and any specie by physical vocal tr",
+"cmd": "git clone https://github.com/babysor/UniThroat.git"
 },
 {
 "repo": "github/github-mcp-server",
@@ -175,18 +182,18 @@
 "cmd": "git clone https://github.com/1Panel-dev/MaxKB.git"
 },
 {
-"repo": "czlonkowski/n8n-mcp",
-"type": "tool",
-"dom": "Communication",
-"desc": "MCP server that lets Claude, ChatGPT, Cursor and other AI assistants operate n8n: debug, edit, validate, test ",
-"cmd": "git clone https://github.com/czlonkowski/n8n-mcp.git"
-},
-{
 "repo": "apify/apify-mcp-server",
 "type": "tool",
 "dom": "Data",
 "desc": "The Apify MCP server enables your AI agents to extract data from social media, search engines, maps, e-commerc",
 "cmd": "git clone https://github.com/apify/apify-mcp-server.git"
+},
+{
+"repo": "czlonkowski/n8n-mcp",
+"type": "tool",
+"dom": "Communication",
+"desc": "MCP server that lets Claude, ChatGPT, Cursor and other AI assistants operate n8n: debug, edit, validate, test ",
+"cmd": "git clone https://github.com/czlonkowski/n8n-mcp.git"
 },
 {
 "repo": "Evil0ctal/Douyin_TikTok_Download_API",
@@ -343,13 +350,6 @@
 "cmd": "git clone https://github.com/JoeanAmier/XHS-Downloader.git"
 },
 {
-"repo": "ccfos/nightingale",
-"type": "tool",
-"dom": "Data",
-"desc": "Open-source, self-hosted alerting for metrics, logs, and databases. Includes a built-in AI agent and MCP serve",
-"cmd": "git clone https://github.com/ccfos/nightingale.git"
-},
-{
 "repo": "paperclipai/paperclip",
 "type": "skill",
 "dom": "Automation",
@@ -362,13 +362,6 @@
 "dom": "Data",
 "desc": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, com",
 "cmd": "git clone https://github.com/thedotmack/claude-mem.git"
-},
-{
-"repo": "tt-a1i/archify",
-"type": "skill",
-"dom": "Code",
-"desc": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architectur",
-"cmd": "git clone https://github.com/tt-a1i/archify.git"
 },
 {
 "repo": "KnowifyLab/Understand-Anything",
@@ -525,6 +518,13 @@
 "cmd": "git clone https://github.com/Leonxlnx/cinetic.git"
 },
 {
+"repo": "0x0funky/agent-sprite-forge",
+"type": "skill",
+"dom": "Automation",
+"desc": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effe",
+"cmd": "git clone https://github.com/0x0funky/agent-sprite-forge.git"
+},
+{
 "repo": "doorlessai/stickman-video-director",
 "type": "skill",
 "dom": "Automation",
@@ -602,18 +602,18 @@
 "cmd": "git clone https://github.com/anbeime/skill.git"
 },
 {
-"repo": "arjun988/blender-skills",
-"type": "skill",
-"dom": "Code",
-"desc": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blo",
-"cmd": "git clone https://github.com/arjun988/blender-skills.git"
-},
-{
 "repo": "backnotprop/pstack",
 "type": "skill",
 "dom": "Code",
 "desc": "Use pstack with claude, codex, pi, antigravity - Skills and principles for rigorous AI-assisted engineering",
 "cmd": "git clone https://github.com/backnotprop/pstack.git"
+},
+{
+"repo": "arjun988/blender-skills",
+"type": "skill",
+"dom": "Code",
+"desc": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blo",
+"cmd": "git clone https://github.com/arjun988/blender-skills.git"
 },
 {
 "repo": "kaankiziltug/logo-design-skill",
@@ -670,13 +670,6 @@
 "dom": "Code",
 "desc": "Professional Blender 5.3 skills for AI agents",
 "cmd": "git clone https://github.com/EL4CTEO/blender-skills.git"
-},
-{
-"repo": "deanpeters/Product-Manager-Skills",
-"type": "skill",
-"dom": "Code",
-"desc": "Product Management skills framework built on battle-tested methods for Claude Code, Cowork, Codex, and AI agen",
-"cmd": "git clone https://github.com/deanpeters/Product-Manager-Skills.git"
 },
 {
 "repo": "morluto/rea",
@@ -780,7 +773,7 @@
 "repo": "sickn33/agentic-awesome-skills",
 "type": "skill",
 "dom": "Code",
-"desc": "4,077+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog dis",
+"desc": "4,098+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog dis",
 "cmd": "git clone https://github.com/sickn33/agentic-awesome-skills.git"
 },
 {
@@ -945,18 +938,18 @@
 "cmd": "git clone https://github.com/HKUDS/nanobot.git"
 },
 {
-"repo": "zhayujie/CowAgent",
-"type": "agent",
-"dom": "Code",
-"desc": "Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memor",
-"cmd": "git clone https://github.com/zhayujie/CowAgent.git"
-},
-{
 "repo": "walidboulanouar/freefall",
 "type": "agent",
 "dom": "Design",
 "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works w",
 "cmd": "git clone https://github.com/walidboulanouar/freefall.git"
+},
+{
+"repo": "zhayujie/CowAgent",
+"type": "agent",
+"dom": "Code",
+"desc": "Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memor",
+"cmd": "git clone https://github.com/zhayujie/CowAgent.git"
 },
 {
 "repo": "siyuan-note/siyuan",
